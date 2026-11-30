@@ -91,11 +91,9 @@ Las fotos y los PDF se leen en el teléfono y solo se envía el texto; si eliges
 
 ## Novedades
 
-**0.4.17**
+**0.4.18**
 
-- **Inicio de sesión arreglado.** El botón de iniciar sesión de la pantalla «No hemos podido verificar este móvil» funciona siempre.
-- **Sin nada que apuntar.** La línea que cuenta los mensajes sin nada que apuntar ya cuenta bien, con un texto neutro, y es más fácil de tocar.
-- **Acceso limitado.** Las personas adultas con acceso limitado ven por qué no pueden usar un código del piloto, sin enviarlo.
+- **Vincular una cuenta.** La pantalla ya no se queda cargando si sales de la app con el selector de cuentas de Google abierto.
 
 Novedades de cada versión (en inglés): [CHANGELOG.md](CHANGELOG.md).
 

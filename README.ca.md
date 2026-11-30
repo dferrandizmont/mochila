@@ -91,11 +91,9 @@ Les fotos i els PDF es llegeixen al telèfon i només se n’envia el text; si t
 
 ## Novetats
 
-**0.4.17**
+**0.4.18**
 
-- **Inici de sessió arreglat.** El botó d’iniciar sessió de la pantalla «No hem pogut verificar aquest mòbil» funciona sempre.
-- **Sense res per apuntar.** La línia que compta els missatges sense res per apuntar ja compta bé, amb un text neutre, i és més fàcil de tocar.
-- **Accés limitat.** Les persones adultes amb accés limitat veuen per què no poden fer servir un codi del pilot, sense enviar-lo.
+- **Vincula un compte.** La pantalla ja no es queda carregant si surts de l’app amb el selector de comptes de Google obert.
 
 Novetats de cada versió (en anglès): [CHANGELOG.md](CHANGELOG.md).
 

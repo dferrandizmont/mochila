@@ -91,11 +91,9 @@ Photos and PDFs are read on your phone and only the text is sent; if you choose 
 
 ## What's new
 
-**0.4.17**
+**0.4.18**
 
-- **Sign-in fixed.** The sign-in button on the "We couldn’t verify this phone" screen works every time.
-- **Nothing to note.** The line that counts messages with nothing to note is now accurate, uses neutral wording and is easier to tap.
-- **Limited access.** Adults with limited access see why they cannot use a pilot code, without sending it.
+- **Link an account.** The screen no longer keeps loading if you leave the app while the Google account picker is open.
 
 What's new in each version (in English): [CHANGELOG.md](CHANGELOG.md).
 

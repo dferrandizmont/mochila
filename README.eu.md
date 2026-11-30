@@ -91,11 +91,9 @@ Argazkiak eta PDFak telefonoan irakurtzen dira, eta testua bakarrik bidaltzen da
 
 ## Berriak
 
-**0.4.17**
+**0.4.18**
 
-- **Saio-hasiera konponduta.** «Ezin izan dugu telefono hau egiaztatu» pantailako saioa hasteko botoiak beti funtzionatzen du.
-- **Ezer apuntatzekorik gabe.** Ezer apuntatzekorik gabeko mezuak zenbatzen dituen lerroak ondo zenbatzen du orain, testu neutro batekin, eta errazagoa da sakatzea.
-- **Sarbide mugatua.** Sarbide mugatua duten helduek ikusten dute zergatik ezin duten pilotuaren kodea erabili, bidali gabe.
+- **Lotu kontu bat.** Pantaila ez da kargatzen geratzen Googleren kontu-hautatzailea irekita dagoela aplikaziotik irtenez gero.
 
 Bertsio bakoitzeko berrikuntzak (ingelesez): [CHANGELOG.md](CHANGELOG.md).
 

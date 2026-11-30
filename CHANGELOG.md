@@ -15,6 +15,10 @@ Settings.
 
 Nothing yet.
 
+## v0.4.18 (0.4.18+79) · 2026-11-30
+
+- Fixed "Link an account" and Google reauthentication getting stuck when the account picker is interrupted in the background.
+
 ## v0.4.17 (0.4.17+78) · 2026-11-27
 
 - Fixed the sign-in button on the “couldn’t verify this device” and network-limit screens, which could fail silently.
