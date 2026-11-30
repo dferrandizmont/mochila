@@ -15,6 +15,17 @@ Settings.
 
 Nothing yet.
 
+## v0.4.19 (0.4.19+80) · 2026-11-30
+
+- Android widget: it now shows the school lunch of the day ("Comen hoy", "Han comido hoy" from 14:00, and the next school day's after the day's last activity, which can be Monday) in both looks, once for the children who eat the same and by name when they differ, never ahead of tomorrow's reminder (measured with the phone's own text layout, so it fits beside it when it really does), and, short of room, it shrinks instead of disappearing: without its label, then a short name and the first dish, then one line, "Different menus, see them in the app" (the square 2x2 widget shows none; in the Illustrated look the drawing gives up a line before the lunch is dropped); a tap on the lunch opens Today on that day (or the week screen on it), where each child's lunch is told with their diet. Settings > Widget has a switch to hide it.
+- Today and the widget now show the lunch of each child's own diet, or the base menu when their diet has no variant that day, instead of always the base menu. Today no longer shows a lunch on a trip with a packed lunch or on colònies, and keeps one line per child when two share a first name. The school card opened from Today shows the child's own diet or exactly the base menu, never another diet's, and when one child who eats at school has no menu the family line names the children it does know instead of speaking for everyone. Today's lunch row does the same, and on iOS hiding the lock-screen details now takes the detailed widget snapshot off at once, also when the app starts offline after a failed removal.
+- The Android widgets no longer appear on lock-screen widget areas (Android 16 QPR1 and later), and turning the lunch off in Settings > Widget takes it off the widget at once, even offline.
+- Website: shorter path down the page: first screen, how it works (the demo), privacy in three short facts, install (Google Play, QR, iPhone), then "More things" with Today, Widgets, Family and "Your way" as tabs, the questions and the closing. The install section moves from the ninth place to the fourth, and on phones the page is about a third shorter. In dark mode the secondary text on the sky band, the demo and the muted sections keeps the hue of the page instead of plain grey.
+- Fixed push registration recovering sooner when another device displaces it from the account's device limit.
+- Added Catalonia's 2027–28 school calendar, including the first and last days of term and the Christmas and Easter breaks.
+- New BOE holidays appear in manually transcribed school calendars without overwriting their verified files.
+- The school calendar now shows the local holiday notice when municipal data is missing for the selected school year.
+
 ## v0.4.18 (0.4.18+79) · 2026-11-30
 
 - Fixed "Link an account" and Google reauthentication getting stuck when the account picker is interrupted in the background.

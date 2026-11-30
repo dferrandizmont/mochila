@@ -91,9 +91,11 @@ Les fotos i els PDF es llegeixen al telèfon i només se n’envia el text; si t
 
 ## Novetats
 
-**0.4.18**
+**0.4.19**
 
-- **Vincula un compte.** La pantalla ja no es queda carregant si surts de l’app amb el selector de comptes de Google obert.
+- El widget d’Android mostra el menú del menjador del dia en els estils Llista i Il·lustrat. Si els menús són diferents, indica què dina cada infant. Per amagar-lo, desactiva «Menú del menjador» a Ajustos › Widget de la pantalla d’inici.
+- A la pestanya «Avui» i al widget hi veuràs el menú que correspon a la dieta de cada infant.
+- Els widgets ja no apareixen a la pantalla de bloqueig.
 
 Novetats de cada versió (en anglès): [CHANGELOG.md](CHANGELOG.md).
 

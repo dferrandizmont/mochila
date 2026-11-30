@@ -91,9 +91,11 @@ Las fotos y los PDF se leen en el teléfono y solo se envía el texto; si eliges
 
 ## Novedades
 
-**0.4.18**
+**0.4.19**
 
-- **Vincular una cuenta.** La pantalla ya no se queda cargando si sales de la app con el selector de cuentas de Google abierto.
+- El widget de Android muestra el menú del comedor del día en los estilos Lista e Ilustrado. Si los menús son distintos, indica qué come cada niño. Para ocultarlo, desactiva «Menú del comedor» en Ajustes › Widget de la pantalla de inicio.
+- En la pestaña «Hoy» y en el widget se ve el menú que corresponde a la dieta de cada niño.
+- Los widgets ya no aparecen en la pantalla de bloqueo.
 
 Novedades de cada versión (en inglés): [CHANGELOG.md](CHANGELOG.md).
 

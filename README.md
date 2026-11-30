@@ -91,9 +91,11 @@ Photos and PDFs are read on your phone and only the text is sent; if you choose 
 
 ## What's new
 
-**0.4.18**
+**0.4.19**
 
-- **Link an account.** The screen no longer keeps loading if you leave the app while the Google account picker is open.
+- The Android widget shows the day’s school lunch menu in both the List and Illustrated styles. If the menus differ, it shows what each child is having. To hide the menu, turn off “School lunch menu” in Settings › Home screen widget.
+- The Today tab and the widget show the menu for each child’s diet.
+- Widgets no longer appear on the lock screen.
 
 What's new in each version (in English): [CHANGELOG.md](CHANGELOG.md).
 

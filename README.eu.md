@@ -91,9 +91,11 @@ Argazkiak eta PDFak telefonoan irakurtzen dira, eta testua bakarrik bidaltzen da
 
 ## Berriak
 
-**0.4.18**
+**0.4.19**
 
-- **Lotu kontu bat.** Pantaila ez da kargatzen geratzen Googleren kontu-hautatzailea irekita dagoela aplikaziotik irtenez gero.
+- Androiden, widgetak eguneko jantokiko menua erakusten du «Zerrenda» eta «Irudiduna» estiloetan. Menuak desberdinak badira, haur bakoitzaren izenaren ondoan agertzen da bere menua. Menua ezkutatzeko, desaktibatu «Jantokiko menua» aukera «Ezarpenak › Hasierako widgeta» atalean.
+- «Gaur» fitxan eta widgetean haur bakoitzaren dietari dagokion menua agertzen da.
+- Widgetak ez dira jada blokeo-pantailan agertzen.
 
 Bertsio bakoitzeko berrikuntzak (ingelesez): [CHANGELOG.md](CHANGELOG.md).
 
