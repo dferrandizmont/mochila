@@ -91,11 +91,13 @@ Les fotos i els PDF es llegeixen al telèfon i només se n’envia el text; si t
 
 ## Novetats
 
-**0.4.19**
+**0.4.20**
 
-- El widget d’Android mostra el menú del menjador del dia en els estils Llista i Il·lustrat. Si els menús són diferents, indica què dina cada infant. Per amagar-lo, desactiva «Menú del menjador» a Ajustos › Widget de la pantalla d’inici.
-- A la pestanya «Avui» i al widget hi veuràs el menú que correspon a la dieta de cada infant.
-- Els widgets ja no apareixen a la pantalla de bloqueig.
+- A Setmana i Mes, la targeta de l’escola assenyala el destacat del dia i té el botó «Tot l’horari» per veure el dia sencer.
+- A l’estiu, el widget mostra el casal de cada infant amb la seva hora.
+- El resum del vespre fa servir el menú de la dieta de cada infant.
+- L’app s'obre abans quan ja té dades desades.
+- Nova política de privacitat (1.16): les respostes de suport ja no porten seguiment.
 
 Novetats de cada versió (en anglès): [CHANGELOG.md](CHANGELOG.md).
 

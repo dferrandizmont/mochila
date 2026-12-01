@@ -91,11 +91,13 @@ Las fotos y los PDF se leen en el teléfono y solo se envía el texto; si eliges
 
 ## Novedades
 
-**0.4.19**
+**0.4.20**
 
-- El widget de Android muestra el menú del comedor del día en los estilos Lista e Ilustrado. Si los menús son distintos, indica qué come cada niño. Para ocultarlo, desactiva «Menú del comedor» en Ajustes › Widget de la pantalla de inicio.
-- En la pestaña «Hoy» y en el widget se ve el menú que corresponde a la dieta de cada niño.
-- Los widgets ya no aparecen en la pantalla de bloqueo.
+- En Semana y Mes, la tarjeta del colegio señala lo destacado del día y tiene el botón «Todo el horario» para ver el día entero.
+- En verano, el widget muestra el casal de cada niño con su hora.
+- El resumen de la tarde usa el menú de la dieta de cada niño.
+- La app abre antes cuando ya tiene datos guardados.
+- Nueva política de privacidad (1.16): las respuestas de soporte ya no llevan seguimiento.
 
 Novedades de cada versión (en inglés): [CHANGELOG.md](CHANGELOG.md).
 

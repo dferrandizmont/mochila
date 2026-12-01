@@ -91,11 +91,13 @@ As fotos e os PDF lense no teléfono e só se envía o texto; se escolles unha l
 
 ## Novidades
 
-**0.4.19**
+**0.4.20**
 
-- O widget de Android mostra o menú do comedor de cada día nos estilos Lista e Ilustrado. Se os menús son distintos, indica que come cada neno. Para ocultalo, desactiva «Menú do comedor» en Axustes › Widget de inicio.
-- Na lapela «Hoxe» e no widget aparece o menú que lle corresponde a cada neno segundo a súa dieta.
-- Os widgets xa non aparecen na pantalla de bloqueo.
+- Nas vistas «Semana» e «Mes», a tarxeta do colexio mostra o máis destacado do día. Co botón «Todo o horario» podes ver o horario completo dese día.
+- No verán, o widget mostra o campamento de cada neno e a hora correspondente.
+- O resumo da tarde usa o menú da dieta de cada neno.
+- A app ábrese máis rápido cando xa ten datos gardados.
+- Nova política de privacidade (1.16). As respostas do equipo de soporte xa non inclúen elementos de rastrexo.
 
 Novidades de cada versión (en inglés): [CHANGELOG.md](CHANGELOG.md).
 

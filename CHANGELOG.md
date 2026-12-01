@@ -15,6 +15,16 @@ Settings.
 
 Nothing yet.
 
+## v0.4.20 (0.4.20+81) · 2026-12-01
+
+- Today and Week open with less work when there is saved data, and the free version no longer includes the in-app purchase library.
+- iOS widget: it now shows the school lunch ("Comen hoy", "Han comido hoy" from 14:00) under the children, in the medium and large sizes, shrinking to a short form or to "different menus, see them in the app" when there is little room, and it follows the lunch switch in Settings > Widget. Tapping it opens that day in the app.
+- The evening summary uses each child's diet, and widget privacy and menu settings are more reliable.
+- Android widget: in the summer holidays the child's casal now shows in the widget, as Today writes it ("09:00–13:00 Casal de mar · Parc"): as a row in the child's column in the List look, with its time in the sentence of both looks (said once when several children share it), hidden when it ends. In the Illustrated look the casal and its hour are never the part of the sentence that gets cut.
+- iOS: notifications sent while the app is open now show as a banner, including the "Try tomorrow's summary" preview.
+- Week and month day panels: the school card now says "Highlights of the day" above the special classes (English, swimming, music...) and has a "Full timetable" button that unfolds the whole day in place and folds it again, so a single class no longer looks like the child's whole day.
+- Privacy policy (version 1.16): support replies are now sent through Cloudflare instead of Resend, with no open tracking or rewritten links; Brevo is no longer used.
+
 ## v0.4.19 (0.4.19+80) · 2026-11-30
 
 - Android widget: it now shows the school lunch of the day ("Comen hoy", "Han comido hoy" from 14:00, and the next school day's after the day's last activity, which can be Monday) in both looks, once for the children who eat the same and by name when they differ, never ahead of tomorrow's reminder (measured with the phone's own text layout, so it fits beside it when it really does), and, short of room, it shrinks instead of disappearing: without its label, then a short name and the first dish, then one line, "Different menus, see them in the app" (the square 2x2 widget shows none; in the Illustrated look the drawing gives up a line before the lunch is dropped); a tap on the lunch opens Today on that day (or the week screen on it), where each child's lunch is told with their diet. Settings > Widget has a switch to hide it.

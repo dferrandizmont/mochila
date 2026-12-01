@@ -91,11 +91,13 @@ Argazkiak eta PDFak telefonoan irakurtzen dira, eta testua bakarrik bidaltzen da
 
 ## Berriak
 
-**0.4.19**
+**0.4.20**
 
-- Androiden, widgetak eguneko jantokiko menua erakusten du «Zerrenda» eta «Irudiduna» estiloetan. Menuak desberdinak badira, haur bakoitzaren izenaren ondoan agertzen da bere menua. Menua ezkutatzeko, desaktibatu «Jantokiko menua» aukera «Ezarpenak › Hasierako widgeta» atalean.
-- «Gaur» fitxan eta widgetean haur bakoitzaren dietari dagokion menua agertzen da.
-- Widgetak ez dira jada blokeo-pantailan agertzen.
+- «Astea» eta «Hilabetea» ikuspegietan, eskolako txartelak eguneko aipagarrienak erakusten ditu. «Ordutegi osoa» botoiak egun osoko ordutegia irekitzen du.
+- Udan, widgetak haur bakoitzaren hiri-udalekua eta dagokion ordua erakusten ditu.
+- Arratsaldeko laburpenak haur bakoitzaren dietari dagokion menua erabiltzen du.
+- Aplikazioa azkarrago irekitzen da datuak gordeta dituenean.
+- Pribatutasun-politika berria (1.16). Laguntza-taldearen erantzunek jada ez dute jarraipen-elementurik.
 
 Bertsio bakoitzeko berrikuntzak (ingelesez): [CHANGELOG.md](CHANGELOG.md).
 

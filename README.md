@@ -91,11 +91,13 @@ Photos and PDFs are read on your phone and only the text is sent; if you choose 
 
 ## What's new
 
-**0.4.19**
+**0.4.20**
 
-- The Android widget shows the day’s school lunch menu in both the List and Illustrated styles. If the menus differ, it shows what each child is having. To hide the menu, turn off “School lunch menu” in Settings › Home screen widget.
-- The Today tab and the widget show the menu for each child’s diet.
-- Widgets no longer appear on the lock screen.
+- In Week and Month, the school card highlights the day's special classes and has a "Full timetable" button to see the whole day.
+- In the summer, the widget shows each child's casal with its time.
+- The evening summary uses the menu for each child's diet.
+- The app opens faster when it already has saved data.
+- New privacy policy (1.16): support replies no longer carry any tracking.
 
 What's new in each version (in English): [CHANGELOG.md](CHANGELOG.md).
 
