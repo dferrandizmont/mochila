@@ -91,14 +91,12 @@ Argazkiak eta PDFak telefonoan irakurtzen dira, eta testua bakarrik bidaltzen da
 
 ## Berriak
 
-**0.4.21**
+**0.4.22**
 
-- Gordetako menu bat ordeztu aurretik, aplikazioak galdetu eta hilabetea eta dieta zehazten ditu.
-- Cateringeko PDF laburrek, dieta bat baino gehiago badute, dieta-hautatzailea irekitzen dute.
-- «Menú de Nadal» eta menuko jaiegunak ondo gordetzen dira.
-- Menu estandarraren kopia den dieta-aldaerak hori egunero adierazten du berrikusi arte.
-- Eskola lehenago amaitzen den egunetan, benetako irteera-ordua agertzen da.
-- Xehetasunak ezkutatuta, widgetak Gaur ataleko gauzak berdin zenbatzen ditu.
+- Cateringeko menua ez da gordetzen zati batean bakarrik irakurri bada: egiaztatutako egunak eta aldatuko liratekeen gordetakoak ikusiko dituzu.
+- Egiaztatutako egunak bakarrik gorde ditzakezu, ezer ezabatu gabe.
+- Menu bat irakurri ezin bada, posta elektronikoz bidal diezagukezu.
+- Dietak ez dira nahasten, izen bereko menuek orrialdea adierazten dute eta azentuak ondo ikusten dira.
 
 Bertsio bakoitzeko berrikuntzak (ingelesez): [CHANGELOG.md](CHANGELOG.md).
 

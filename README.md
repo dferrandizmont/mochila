@@ -91,14 +91,12 @@ Photos and PDFs are read on your phone and only the text is sent; if you choose 
 
 ## What's new
 
-**0.4.21**
+**0.4.22**
 
-- Before replacing a saved menu, the app asks and names the month and the diet.
-- Short caterer PDFs with several diets open the diet picker.
-- "Menú de Nadal" and holidays in the menu are saved correctly.
-- A diet variant created as a copy of the standard menu says so day by day until you review it.
-- Early finish days show the real finish time.
-- With details hidden, the widget counts things the same way as Today.
+- The caterer menu is no longer saved if it was only partly read: you see the checked days and which saved days would change.
+- You can save just the checked days without deleting anything.
+- If a menu cannot be read, you can e-mail it to us.
+- Diets are no longer mixed, menus with the same name show their page, and accents display correctly.
 
 What's new in each version (in English): [CHANGELOG.md](CHANGELOG.md).
 

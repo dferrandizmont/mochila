@@ -91,14 +91,12 @@ Les fotos i els PDF es llegeixen al telèfon i només se n’envia el text; si t
 
 ## Novetats
 
-**0.4.21**
+**0.4.22**
 
-- Abans de substituir un menú ja desat, l’app ho pregunta i diu el mes i la dieta.
-- Els PDF curts del càtering amb diverses dietes obren el selector de dietes.
-- «Menú de Nadal» i els dies festius del menú es desen bé.
-- Una variant de dieta creada com a còpia del menú estàndard ho indica dia a dia fins que la revisis.
-- Els dies de sortida anticipada mostren l'hora real de sortida.
-- El widget, amb els detalls amagats, compta les coses igual que Avui.
+- El menú del càtering ja no es desa si s’ha llegit només en part: veuràs els dies comprovats i els desats que canviarien.
+- Pots desar només els dies comprovats sense esborrar res.
+- Si no es pot llegir un menú, ens el pots enviar per correu.
+- Les dietes ja no es barregen, els menús amb el mateix nom indiquen la pàgina i els accents es veuen bé.
 
 Novetats de cada versió (en anglès): [CHANGELOG.md](CHANGELOG.md).
 

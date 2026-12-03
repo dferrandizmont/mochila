@@ -15,6 +15,15 @@ Settings.
 
 Nothing yet.
 
+## v0.4.22 (0.4.22+83) · 2026-12-03
+
+- Caterer menu import no longer saves a menu that was read only in part or could not be checked against the PDF page. Each held page says plainly, for that diet and month, which days were read and checked (date and first dish), which could not be checked, and which saved days saving would remove or change. You can save just the checked days (saved meals and holidays read on the page are kept), save anyway, try again or leave it as it is. A reading that is fine but would change saved days asks before saving. A held page of one diet never hides or blocks the others, and a reread that cannot be used keeps the earlier one.
+- When a caterer's menu cannot be read at all, the app says sorry, saves nothing and, on mobile, offers "Send us this menu", which opens your own e-mail app with the page attached after the usual explanation (the app itself sends nothing).
+- Diet variants stay apart: a reading that mixes diets or repeats a date is never saved as one diet. When a caterer PDF has several menus with the same title for a month, the picker and the review cards show each page number, and you choose where each one is saved.
+- Imported dishes, timetables and activities show accents and apostrophes as written: codes such as `&ograve;` no longer appear (server and app).
+- Teacher names and contact details are removed from imported timetables and menus even when the text came escaped or with invisible characters (server).
+- Fixed a Catalan typo in the caterer menu import prompt.
+
 ## v0.4.21 (0.4.21+82) · 2026-12-02
 
 - Importing a caterer's menu now asks for confirmation before replacing a saved menu for the same month and diet. If a selected menu cannot be checked, you can retry before any menu in the batch is saved.

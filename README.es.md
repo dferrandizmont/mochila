@@ -91,14 +91,12 @@ Las fotos y los PDF se leen en el teléfono y solo se envía el texto; si eliges
 
 ## Novedades
 
-**0.4.21**
+**0.4.22**
 
-- Antes de sustituir un menú ya guardado, la app pregunta y dice el mes y la dieta.
-- Los PDF cortos del catering con varias dietas abren el selector de dietas.
-- «Menú de Nadal» y los días festivos del menú se guardan bien.
-- Una variante de dieta creada como copia del menú estándar lo indica día a día hasta que la revises.
-- Los días de salida anticipada muestran la hora real de salida.
-- El widget, con los detalles ocultos, cuenta las cosas igual que Hoy.
+- El menú del catering ya no se guarda si se leyó solo en parte: verás los días comprobados y los guardados que cambiarían.
+- Puedes guardar solo los días comprobados sin borrar nada.
+- Si no se puede leer un menú, puedes enviárnoslo por correo.
+- Las dietas ya no se mezclan, los menús con el mismo nombre indican su página y los acentos se ven bien.
 
 Novedades de cada versión (en inglés): [CHANGELOG.md](CHANGELOG.md).
 
