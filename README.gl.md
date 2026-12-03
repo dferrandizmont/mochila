@@ -91,13 +91,14 @@ As fotos e os PDF lense no teléfono e só se envía o texto; se escolles unha l
 
 ## Novidades
 
-**0.4.20**
+**0.4.21**
 
-- Nas vistas «Semana» e «Mes», a tarxeta do colexio mostra o máis destacado do día. Co botón «Todo o horario» podes ver o horario completo dese día.
-- No verán, o widget mostra o campamento de cada neno e a hora correspondente.
-- O resumo da tarde usa o menú da dieta de cada neno.
-- A app ábrese máis rápido cando xa ten datos gardados.
-- Nova política de privacidade (1.16). As respostas do equipo de soporte xa non inclúen elementos de rastrexo.
+- Antes de substituír un menú gardado, a app pregunta e indica o mes e a dieta.
+- Os PDF curtos do catering con varias dietas abren o selector de dietas.
+- «Menú de Nadal» e os festivos do menú gárdanse correctamente.
+- A variante dunha dieta creada como copia do menú estándar indícao día a día ata que a revises.
+- Os días con saída anticipada mostran a hora real de saída.
+- Co widget sen detalles, cóntanse as cousas igual que en Hoxe.
 
 Novidades de cada versión (en inglés): [CHANGELOG.md](CHANGELOG.md).
 

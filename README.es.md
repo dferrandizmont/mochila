@@ -91,13 +91,14 @@ Las fotos y los PDF se leen en el teléfono y solo se envía el texto; si eliges
 
 ## Novedades
 
-**0.4.20**
+**0.4.21**
 
-- En Semana y Mes, la tarjeta del colegio señala lo destacado del día y tiene el botón «Todo el horario» para ver el día entero.
-- En verano, el widget muestra el casal de cada niño con su hora.
-- El resumen de la tarde usa el menú de la dieta de cada niño.
-- La app abre antes cuando ya tiene datos guardados.
-- Nueva política de privacidad (1.16): las respuestas de soporte ya no llevan seguimiento.
+- Antes de sustituir un menú ya guardado, la app pregunta y dice el mes y la dieta.
+- Los PDF cortos del catering con varias dietas abren el selector de dietas.
+- «Menú de Nadal» y los días festivos del menú se guardan bien.
+- Una variante de dieta creada como copia del menú estándar lo indica día a día hasta que la revises.
+- Los días de salida anticipada muestran la hora real de salida.
+- El widget, con los detalles ocultos, cuenta las cosas igual que Hoy.
 
 Novedades de cada versión (en inglés): [CHANGELOG.md](CHANGELOG.md).
 

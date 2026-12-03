@@ -91,13 +91,14 @@ Argazkiak eta PDFak telefonoan irakurtzen dira, eta testua bakarrik bidaltzen da
 
 ## Berriak
 
-**0.4.20**
+**0.4.21**
 
-- «Astea» eta «Hilabetea» ikuspegietan, eskolako txartelak eguneko aipagarrienak erakusten ditu. «Ordutegi osoa» botoiak egun osoko ordutegia irekitzen du.
-- Udan, widgetak haur bakoitzaren hiri-udalekua eta dagokion ordua erakusten ditu.
-- Arratsaldeko laburpenak haur bakoitzaren dietari dagokion menua erabiltzen du.
-- Aplikazioa azkarrago irekitzen da datuak gordeta dituenean.
-- Pribatutasun-politika berria (1.16). Laguntza-taldearen erantzunek jada ez dute jarraipen-elementurik.
+- Gordetako menu bat ordeztu aurretik, aplikazioak galdetu eta hilabetea eta dieta zehazten ditu.
+- Cateringeko PDF laburrek, dieta bat baino gehiago badute, dieta-hautatzailea irekitzen dute.
+- «Menú de Nadal» eta menuko jaiegunak ondo gordetzen dira.
+- Menu estandarraren kopia den dieta-aldaerak hori egunero adierazten du berrikusi arte.
+- Eskola lehenago amaitzen den egunetan, benetako irteera-ordua agertzen da.
+- Xehetasunak ezkutatuta, widgetak Gaur ataleko gauzak berdin zenbatzen ditu.
 
 Bertsio bakoitzeko berrikuntzak (ingelesez): [CHANGELOG.md](CHANGELOG.md).
 

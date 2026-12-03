@@ -91,13 +91,14 @@ Photos and PDFs are read on your phone and only the text is sent; if you choose 
 
 ## What's new
 
-**0.4.20**
+**0.4.21**
 
-- In Week and Month, the school card highlights the day's special classes and has a "Full timetable" button to see the whole day.
-- In the summer, the widget shows each child's casal with its time.
-- The evening summary uses the menu for each child's diet.
-- The app opens faster when it already has saved data.
-- New privacy policy (1.16): support replies no longer carry any tracking.
+- Before replacing a saved menu, the app asks and names the month and the diet.
+- Short caterer PDFs with several diets open the diet picker.
+- "Menú de Nadal" and holidays in the menu are saved correctly.
+- A diet variant created as a copy of the standard menu says so day by day until you review it.
+- Early finish days show the real finish time.
+- With details hidden, the widget counts things the same way as Today.
 
 What's new in each version (in English): [CHANGELOG.md](CHANGELOG.md).
 

@@ -15,6 +15,18 @@ Settings.
 
 Nothing yet.
 
+## v0.4.21 (0.4.21+82) · 2026-12-02
+
+- Importing a caterer's menu now asks for confirmation before replacing a saved menu for the same month and diet. If a selected menu cannot be checked, you can retry before any menu in the batch is saved.
+- Widget: with details hidden, a day with nothing for today says so until the switch time instead of showing tomorrow.
+- On Early finish days, Today and Tomorrow now say the school day ends at the finish time (not the usual 16:30) and show the lunch menu without a clock time, before the pick-up; the demo school's short school day period now has its own shorter timetable.
+- Notes now follow the chosen output language more reliably when the message uses unfamiliar words (server).
+- Lunch menu: a diet variant created with "Add a variant" (for example Gluten-free) starts as a copy of the standard menu, and the app now says so. The tab shows a notice with a button to import that diet's menu, every copied day carries a "Copy" tag until you edit it (or import over it), and saving a variant that is still an unreviewed copy asks for confirmation first, so a copy of the standard dishes is never saved as the gluten-free menu by accident, and if you have read the days and they are right, "Mark all as reviewed" (after a short confirmation) takes the notice and the tags away for that diet. A diet variant that was already saved as an exact copy of the standard menu for a month (same dishes, day by day) now shows the same kind of notice on that month, with the import button and "It is fine as it is", which hides it for that month on this device.
+- Widget: with details hidden, the per-child count matches Today even after school starts and in the “Today and tomorrow” view, which is titled “Today” in this mode.
+- Fixed school-menu imports so short PDFs use the diet picker when they show separate menus and weekly continuations use ordinary import. Regular and shared imports preserve the diets in mixed drafts and name the diet before replacing saved menus. Event headings and standalone holiday stamps are saved correctly.
+- School-menu imports list all saved menus they will replace in one confirmation. Short PDFs with explicitly named custom diets also open the diet picker.
+- When the two readings of a school menu disagree, the main reading now prefers real dishes over allergen codes, weights, notes or headings such as "Menú de Nadal", and the other reading is only offered when it is for the same diet. Contact lines never appear in either reading.
+
 ## v0.4.20 (0.4.20+81) · 2026-12-01
 
 - Today and Week open with less work when there is saved data, and the free version no longer includes the in-app purchase library.

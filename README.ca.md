@@ -91,13 +91,14 @@ Les fotos i els PDF es llegeixen al telèfon i només se n’envia el text; si t
 
 ## Novetats
 
-**0.4.20**
+**0.4.21**
 
-- A Setmana i Mes, la targeta de l’escola assenyala el destacat del dia i té el botó «Tot l’horari» per veure el dia sencer.
-- A l’estiu, el widget mostra el casal de cada infant amb la seva hora.
-- El resum del vespre fa servir el menú de la dieta de cada infant.
-- L’app s'obre abans quan ja té dades desades.
-- Nova política de privacitat (1.16): les respostes de suport ja no porten seguiment.
+- Abans de substituir un menú ja desat, l’app ho pregunta i diu el mes i la dieta.
+- Els PDF curts del càtering amb diverses dietes obren el selector de dietes.
+- «Menú de Nadal» i els dies festius del menú es desen bé.
+- Una variant de dieta creada com a còpia del menú estàndard ho indica dia a dia fins que la revisis.
+- Els dies de sortida anticipada mostren l'hora real de sortida.
+- El widget, amb els detalls amagats, compta les coses igual que Avui.
 
 Novetats de cada versió (en anglès): [CHANGELOG.md](CHANGELOG.md).
 
