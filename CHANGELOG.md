@@ -7,13 +7,21 @@ Numbering: the last number goes up with fixes and small tweaks (0.1.0 → 0.1.1)
 (→ 0.2.0), and 1.0.0 will be the production launch in the stores. Every version is tried first in the private test
 channels; Google Play and the App Store get several at once, so they can skip numbers.
 
-Mochila is still in its test stage: every build below is a test build for the people trying the app, and none of them
-is in a store yet. The name in each heading is the release, and the number in brackets is the build the app shows in
+Mochila is still in its test stage, in Spain only: Android builds go to an open test on Google Play, and the App Store
+has an earlier build (0.4.15) for iPhone. The name in each heading is the release, and the number in brackets is the build the app shows in
 Settings.
 
 ## Unreleased
 
 Nothing yet.
+
+## v0.4.23 (0.4.23+84) · 2026-12-04
+
+- Caterer menu import: when the reading limit stops some pages, the result now says so plainly (it is the limit, not the menu) and tells you when you can try again, for example "from 19:12" or "tomorrow from 09:00". Retry waits until then and sends only the pages that can work.
+- iOS: printed holidays in caterer menu PDFs are now read and saved.
+- Caterer menu import: held-back pages name the days like the checked list ("Tue 1 Dec"), and "Add a variant" asks for the variant's name before creating it.
+- Caterer menu import: the list of menus to save into also shows menus saved far ahead and variants created earlier in the same import.
+- Caterer menu import: "Cancel import" is always visible while menus are read and saved. What was already saved stays; if a menu was being saved when you cancelled, the app says it may have been saved and reloads that month.
 
 ## v0.4.22 (0.4.22+83) · 2026-12-03
 

@@ -89,12 +89,10 @@ Las fotos y los PDF se leen en el teléfono y solo se envía el texto; si eliges
 
 ## Novedades
 
-**0.4.22**
+**0.4.23**
 
-- El menú del catering ya no se guarda si se leyó solo en parte: verás los días comprobados y los guardados que cambiarían.
-- Puedes guardar solo los días comprobados sin borrar nada.
-- Si no se puede leer un menú, puedes enviárnoslo por correo.
-- Las dietas ya no se mezclan, los menús con el mismo nombre indican su página y los acentos se ven bien.
+- Si el límite de lecturas detiene alguna página del menú del catering, la app lo dice claramente y te indica a qué hora puedes volver a intentarlo.
+- Puedes cancelar la importación y poner nombre a una variante nueva.
 
 Novedades de cada versión (en inglés): [CHANGELOG.md](CHANGELOG.md).
 

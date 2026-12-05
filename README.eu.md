@@ -89,12 +89,10 @@ Argazkiak eta PDFak telefonoan irakurtzen dira, eta testua bakarrik bidaltzen da
 
 ## Berriak
 
-**0.4.22**
+**0.4.23**
 
-- Cateringeko menua ez da gordetzen zati batean bakarrik irakurri bada: egiaztatutako egunak eta aldatuko liratekeen gordetakoak ikusiko dituzu.
-- Egiaztatutako egunak bakarrik gorde ditzakezu, ezer ezabatu gabe.
-- Menu bat irakurri ezin bada, posta elektronikoz bidal diezagukezu.
-- Dietak ez dira nahasten, izen bereko menuek orrialdea adierazten dute eta azentuak ondo ikusten dira.
+- Irakurketa-mugagatik cateringeko menuko orriren bat ezin bada irakurri, aplikazioak argi azaltzen dizu zergatia eta zer ordutan saia zaitezkeen berriro.
+- Inportazioa bertan behera utz dezakezu, eta aldaera berri bati izena jar diezaiokezu.
 
 Bertsio bakoitzeko berrikuntzak (ingelesez): [CHANGELOG.md](CHANGELOG.md).
 

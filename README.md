@@ -89,12 +89,10 @@ Photos and PDFs are read on your phone and only the text is sent; if you choose 
 
 ## What's new
 
-**0.4.22**
+**0.4.23**
 
-- The caterer menu is no longer saved if it was only partly read: you see the checked days and which saved days would change.
-- You can save just the checked days without deleting anything.
-- If a menu cannot be read, you can e-mail it to us.
-- Diets are no longer mixed, menus with the same name show their page, and accents display correctly.
+- If the reading limit stops a page of the caterer menu, the app says so clearly and tells you when you can try again.
+- You can cancel the import and name a new variant.
 
 What's new in each version (in English): [CHANGELOG.md](CHANGELOG.md).
 

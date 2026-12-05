@@ -89,12 +89,10 @@ Les fotos i els PDF es llegeixen al telèfon i només se n’envia el text; si t
 
 ## Novetats
 
-**0.4.22**
+**0.4.23**
 
-- El menú del càtering ja no es desa si s’ha llegit només en part: veuràs els dies comprovats i els desats que canviarien.
-- Pots desar només els dies comprovats sense esborrar res.
-- Si no es pot llegir un menú, ens el pots enviar per correu.
-- Les dietes ja no es barregen, els menús amb el mateix nom indiquen la pàgina i els accents es veuen bé.
+- Si el límit de lectures atura alguna pàgina del menú del càtering, l'app ho diu clarament i t'indica a quina hora ho pots tornar a provar.
+- Pots cancel·lar la importació i posar nom a una variant nova.
 
 Novetats de cada versió (en anglès): [CHANGELOG.md](CHANGELOG.md).
 
