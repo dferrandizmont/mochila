@@ -14,7 +14,7 @@ La Mochila converte os avisos do colexio na axenda da familia. Copia a mensaxe d
 
 <p>
   <a href="https://play.google.com/store/apps/details?id=es.lamochila.android"><img src="https://img.shields.io/badge/Google_Play-Acceso_anticipado-414141?logo=googleplay&amp;style=for-the-badge" alt="Acceso anticipado en Google Play"></a>
-  <a href="https://apps.apple.com/es/app/la-mochila-agenda-del-cole/id6836800718"><img src="https://img.shields.io/badge/App_Store-Descargar-0D96F6?logo=appstore&amp;style=for-the-badge" alt="Dispoñible na App Store"></a>
+  <a href="https://apps.apple.com/es/app/la-mochila-agenda-del-cole/id6836800718"><img src="https://img.shields.io/badge/App_Store-Descargar-0D96F6?logo=appstore&amp;style=for-the-badge" alt="Dispoñible no App Store"></a>
   <a href="https://lamochila.app/gl/"><img src="https://img.shields.io/badge/Web-lamochila.app-2B6A9E?style=for-the-badge" alt="Web: lamochila.app"></a>
 </p>
 
