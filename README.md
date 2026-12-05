@@ -14,13 +14,11 @@ La Mochila turns school messages into the family agenda. Copy and paste a class 
 
 <p>
   <a href="https://play.google.com/store/apps/details?id=es.lamochila.android"><img src="https://img.shields.io/badge/Google_Play-Early_access-414141?logo=googleplay&amp;style=for-the-badge" alt="Early access on Google Play"></a>
+  <a href="https://apps.apple.com/es/app/la-mochila-agenda-del-cole/id6836800718"><img src="https://img.shields.io/badge/App_Store-Download-0D96F6?logo=appstore&amp;style=for-the-badge" alt="Download on the App Store"></a>
   <a href="https://lamochila.app/en/"><img src="https://img.shields.io/badge/Website-lamochila.app-2B6A9E?style=for-the-badge" alt="Website: lamochila.app"></a>
-  <!--
-  <a href="[APP_STORE_LINK]"><img src="https://img.shields.io/badge/App_Store-Download-0D96F6?logo=appstore&amp;style=for-the-badge" alt="Download on the App Store"></a>
-  -->
 </p>
 
-Android: open test on Google Play, in Spain, with no sign-up. iPhone: coming soon. The website also has a demo with three example notices: [lamochila.app](https://lamochila.app/en/).
+Android: open test on Google Play, in Spain, with no sign-up. iPhone: on the App Store, in Spain only. The website also has a demo with three example notices: [lamochila.app](https://lamochila.app/en/).
 
 <details>
 <summary>Join the beta on Google Play</summary>

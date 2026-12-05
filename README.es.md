@@ -14,13 +14,11 @@ La Mochila convierte los avisos del cole en la agenda de la familia. Copia el me
 
 <p>
   <a href="https://play.google.com/store/apps/details?id=es.lamochila.android"><img src="https://img.shields.io/badge/Google_Play-Acceso_anticipado-414141?logo=googleplay&amp;style=for-the-badge" alt="Acceso anticipado en Google Play"></a>
+  <a href="https://apps.apple.com/es/app/la-mochila-agenda-del-cole/id6836800718"><img src="https://img.shields.io/badge/App_Store-Descargar-0D96F6?logo=appstore&amp;style=for-the-badge" alt="Disponible en App Store"></a>
   <a href="https://lamochila.app"><img src="https://img.shields.io/badge/Web-lamochila.app-2B6A9E?style=for-the-badge" alt="Web: lamochila.app"></a>
-  <!--
-  <a href="[ENLACE_APP_STORE]"><img src="https://img.shields.io/badge/App_Store-Descargar-0D96F6?logo=appstore&amp;style=for-the-badge" alt="Disponible en App Store"></a>
-  -->
 </p>
 
-Android: prueba abierta en Google Play, en España, sin registrarse. iPhone: próximamente. En la web también hay una demo con tres avisos de ejemplo: [lamochila.app](https://lamochila.app).
+Android: prueba abierta en Google Play, en España, sin registrarse. iPhone: en el App Store, solo en España. En la web también hay una demo con tres avisos de ejemplo: [lamochila.app](https://lamochila.app).
 
 <details>
 <summary>Únete a la beta de Google Play</summary>

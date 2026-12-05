@@ -14,13 +14,11 @@ La Mochila converteix els avisos de l’escola en l’agenda de la família. Cop
 
 <p>
   <a href="https://play.google.com/store/apps/details?id=es.lamochila.android"><img src="https://img.shields.io/badge/Google_Play-Acc%C3%A9s_anticipat-414141?logo=googleplay&amp;style=for-the-badge" alt="Accés anticipat a Google Play"></a>
+  <a href="https://apps.apple.com/es/app/la-mochila-agenda-del-cole/id6836800718"><img src="https://img.shields.io/badge/App_Store-Descarrega-0D96F6?logo=appstore&amp;style=for-the-badge" alt="Disponible a l’App Store"></a>
   <a href="https://lamochila.app/ca/"><img src="https://img.shields.io/badge/Web-lamochila.app-2B6A9E?style=for-the-badge" alt="Web: lamochila.app"></a>
-  <!--
-  <a href="[ENLLAC_APP_STORE]"><img src="https://img.shields.io/badge/App_Store-Descarrega-0D96F6?logo=appstore&amp;style=for-the-badge" alt="Disponible a l’App Store"></a>
-  -->
 </p>
 
-Android: prova oberta a Google Play, a Espanya, sense registrar-se. iPhone: properament. Al web també hi ha una demo amb tres avisos d’exemple: [lamochila.app](https://lamochila.app/ca/).
+Android: prova oberta a Google Play, a Espanya, sense registrar-se. iPhone: a l’App Store, només a Espanya. Al web també hi ha una demo amb tres avisos d’exemple: [lamochila.app](https://lamochila.app/ca/).
 
 <details>
 <summary>Uneix-te a la beta de Google Play</summary>

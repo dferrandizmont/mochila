@@ -14,13 +14,11 @@ La Mochilak eskolako oharrak familiaren agenda bihurtzen ditu. Kopiatu gelako ta
 
 <p>
   <a href="https://play.google.com/store/apps/details?id=es.lamochila.android"><img src="https://img.shields.io/badge/Google_Play-Sarbide_goiztiarra-414141?logo=googleplay&amp;style=for-the-badge" alt="Sarbide goiztiarra Google Play-n"></a>
+  <a href="https://apps.apple.com/es/app/la-mochila-agenda-del-cole/id6836800718"><img src="https://img.shields.io/badge/App_Store-Deskargatu-0D96F6?logo=appstore&amp;style=for-the-badge" alt="App Store-n eskuragarri"></a>
   <a href="https://lamochila.app/eu/"><img src="https://img.shields.io/badge/Webgunea-lamochila.app-2B6A9E?style=for-the-badge" alt="Webgunea: lamochila.app"></a>
-  <!--
-  <a href="[APP_STORE_ESTEKA]"><img src="https://img.shields.io/badge/App_Store-Deskargatu-0D96F6?logo=appstore&amp;style=for-the-badge" alt="App Store-n eskuragarri"></a>
-  -->
 </p>
 
-Android: proba irekia Google Play-n, Espainian, izena eman gabe. iPhone: laster. Webgunean demo bat ere badago, asmatutako hiru oharrekin: [lamochila.app](https://lamochila.app/eu/).
+Android: proba irekia Google Play-n, Espainian, izena eman gabe. iPhone: App Storen, Espainian soilik. Webgunean demo bat ere badago, asmatutako hiru oharrekin: [lamochila.app](https://lamochila.app/eu/).
 
 <details>
 <summary>Sartu Google Play-ko betan</summary>
