@@ -89,10 +89,11 @@ Argazkiak eta PDFak telefonoan irakurtzen dira, eta testua bakarrik bidaltzen da
 
 ## Berriak
 
-**0.4.23**
+**0.4.24**
 
-- Irakurketa-mugagatik cateringeko menuko orriren bat ezin bada irakurri, aplikazioak argi azaltzen dizu zergatia eta zer ordutan saia zaitezkeen berriro.
-- Inportazioa bertan behera utz dezakezu, eta aldaera berri bati izena jar diezaiokezu.
+- Jantokiko menua inportatzea fidagarriagoa da orain. Aplikazioak nutrizio-taulak, alergenoen kodeak eta legendak baztertzen ditu, eta afarirako proposamena dagokion lekuan jartzen du.
+- Aplikazioak ezin badu menu bat irakurri, zer gertatu den azaltzen dizu eta menua guri posta elektronikoz bidaltzeko aukera ematen dizu.
+- Orain, menu bat editore berean berriro inportatu ondoren ere gorde dezakezu.
 
 Bertsio bakoitzeko berrikuntzak (ingelesez): [CHANGELOG.md](CHANGELOG.md).
 

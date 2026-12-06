@@ -89,10 +89,11 @@ Las fotos y los PDF se leen en el teléfono y solo se envía el texto; si eliges
 
 ## Novedades
 
-**0.4.23**
+**0.4.24**
 
-- Si el límite de lecturas detiene alguna página del menú del catering, la app lo dice claramente y te indica a qué hora puedes volver a intentarlo.
-- Puedes cancelar la importación y poner nombre a una variante nueva.
+- Importar el menú del cole es más fiable: se ignoran tablas nutricionales, códigos de alérgenos y leyendas, y la propuesta de cena va a su sitio.
+- Si un menú no se puede leer, la app lo explica y te ofrece enviárnoslo por correo.
+- Volver a importar un menú en el mismo editor ya no bloquea el guardado.
 
 Novedades de cada versión (en inglés): [CHANGELOG.md](CHANGELOG.md).
 

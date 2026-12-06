@@ -89,10 +89,11 @@ As fotos e os PDF lense no teléfono e só se envía o texto; se escolles unha l
 
 ## Novidades
 
-**0.4.23**
+**0.4.24**
 
-- Se o límite de lectura impide ler algunha páxina do menú do catering, a app explica claramente o motivo e indícache a que hora podes volver tentalo.
-- Podes cancelar a importación e poñerlle nome a unha variante nova.
+- Importar o menú do comedor é máis fiable. A aplicación ignora as táboas nutricionais, os códigos de alérxenos e as lendas, e coloca a proposta de cea onde corresponde.
+- Se a aplicación non pode ler un menú, explícache o que pasa e dáche a opción de enviárnolo por correo electrónico.
+- Agora podes volver importar un menú no mesmo editor e gardalo.
 
 Novidades de cada versión (en inglés): [CHANGELOG.md](CHANGELOG.md).
 

@@ -89,10 +89,11 @@ Photos and PDFs are read on your phone and only the text is sent; if you choose 
 
 ## What's new
 
-**0.4.23**
+**0.4.24**
 
-- If the reading limit stops a page of the caterer menu, the app says so clearly and tells you when you can try again.
-- You can cancel the import and name a new variant.
+- School menu import is more reliable: nutrition tables, allergen codes and legends are skipped, and the dinner suggestion goes where it belongs.
+- If a menu cannot be read, the app explains it and offers to send it to us by e-mail.
+- Importing a menu again in the same editor no longer blocks saving.
 
 What's new in each version (in English): [CHANGELOG.md](CHANGELOG.md).
 

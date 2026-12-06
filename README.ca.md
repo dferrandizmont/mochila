@@ -89,10 +89,11 @@ Les fotos i els PDF es llegeixen al telèfon i només se n’envia el text; si t
 
 ## Novetats
 
-**0.4.23**
+**0.4.24**
 
-- Si el límit de lectures atura alguna pàgina del menú del càtering, l'app ho diu clarament i t'indica a quina hora ho pots tornar a provar.
-- Pots cancel·lar la importació i posar nom a una variant nova.
+- Importar el menú de l'escola és més fiable: s'ignoren les taules nutricionals, els codis d'al·lèrgens i les llegendes, i la proposta de sopar va al seu lloc.
+- Si un menú no es pot llegir, l'app ho explica i t'ofereix enviar-nos-el per correu.
+- Tornar a importar un menú al mateix editor ja no bloqueja el desament.
 
 Novetats de cada versió (en anglès): [CHANGELOG.md](CHANGELOG.md).
 

@@ -15,6 +15,24 @@ Settings.
 
 Nothing yet.
 
+## v0.4.24 (0.4.24+85) · 2026-12-06
+
+- Importing a second menu in the same editor no longer blocks the save: a month from an earlier import that the server cannot take (a PDF from another year) and that you have not edited is dropped when you import the right one, and if the server still refuses the dates of a month, a clear message with a button to take that month out of the changes replaces the full-screen "no connection" error.
+- Importing a school menu never ends in a dead end: when a photo or PDF cannot be read, the document fits no menu import route, or the server refuses to save what was read, a calm message explains it and offers to send us the menu by e-mail (you review and send it yourself), with the manual way in when it applies. A page of a caterer PDF that fails gets the same "Send us the menu" button. Days are also cut to the 8 dishes the server accepts when saving, so a very long day no longer blocks the save.
+- Caterer menu import compares dishes segment by segment at ingredient boundaries so words cannot cross parentheses, separators or connectors, while accepting multi-part hyphenated compounds and rejecting merged numeric ranges.
+- Caterer menu import keeps a day under review if the reading moves an inline allergen warning to a different food or alters a dietary abbreviation, while accepting equivalent adjacent allergen groups and hyphenation variants.
+- Caterer menu import holds boxes that mix a named closure with food. Checked dishes preserve word boundaries and verify printed allergen traces when the reading includes codes, while accepting equivalent dietary abbreviations.
+- Caterer menu import keeps the Christmas special menu and its dishes, saves confirmed holidays with the checked days, and preserves the saved holiday name on December 25 to avoid a spurious replacement warning.
+- Caterer menu import holds conflicting dishes, invalid allergen codes and unread image regions for review. Reading again retries unresolved images and keeps previously checked days available if the new reading is ambiguous.
+- Caterer menu import keeps the previous choice when backing out or saving nothing, and remembers saved pages, including pages with the same title.
+- Caterer menu import checks ordinary dishes and allergens against the PDF before saving checked days. Malformed rows with invalid allergens protect saved meals from replacement, cells that mix a closure with food stay held, and unread images stay held when a retry cannot inspect the page. A failed remembered-choice write still shows the save result.
+- Menu imports with more than eight dishes on one day no longer fail to save.
+- Legacy menu readings accept longer course lists. Menu imports keep dishes ahead of isolated weights when trimming, and a weight under a course heading no longer shifts the dates. Hybrid readings recover missing days across equivalent diet labels.
+- School menu imports skip nutrition figures, allergen codes and food-group legends. Dated cells with only nutrition figures stay available for review, and a rotating menu keeps its diet when the other reading finds dishes for a different diet.
+- School menu imports move unlabeled slash-separated food-group dinner proposals from courses to the base day's dinner hint.
+- School menu imports keep translated food-group legends distinct and preserve dinner proposals when there is no base-diet entry.
+- Website: iPhone is now on the App Store (Spain only). The first screen and the install section show the official App Store badge and a QR code next to Google Play, and the texts in all five languages no longer say that iPhone is coming soon.
+
 ## v0.4.23 (0.4.23+84) · 2026-12-04
 
 - Caterer menu import: when the reading limit stops some pages, the result now says so plainly (it is the limit, not the menu) and tells you when you can try again, for example "from 19:12" or "tomorrow from 09:00". Retry waits until then and sends only the pages that can work.
