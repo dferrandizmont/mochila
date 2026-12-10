@@ -89,11 +89,11 @@ Photos and PDFs are read on your phone and only the text is sent; if you choose 
 
 ## What's new
 
-**0.4.24**
+**0.4.25**
 
-- School menu import is more reliable: nutrition tables, allergen codes and legends are skipped, and the dinner suggestion goes where it belongs.
-- If a menu cannot be read, the app explains it and offers to send it to us by e-mail.
-- Importing a menu again in the same editor no longer blocks saving.
+- Clearer caterer menus: you pick which menu is your school's and review day by day before saving.
+- Offline, the menu, setup and notices show what is saved on the phone and explain what is missing.
+- Joining with an invitation code is direct, and the evening summary names each child and opens tomorrow.
 
 What's new in each version (in English): [CHANGELOG.md](CHANGELOG.md).
 

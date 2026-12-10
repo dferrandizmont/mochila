@@ -89,11 +89,11 @@ As fotos e os PDF lense no teléfono e só se envía o texto; se escolles unha l
 
 ## Novidades
 
-**0.4.24**
+**0.4.25**
 
-- Importar o menú do comedor é máis fiable. A aplicación ignora as táboas nutricionais, os códigos de alérxenos e as lendas, e coloca a proposta de cea onde corresponde.
-- Se a aplicación non pode ler un menú, explícache o que pasa e dáche a opción de enviárnolo por correo electrónico.
-- Agora podes volver importar un menú no mesmo editor e gardalo.
+- Os menús do catering son máis claros. Ti escolles o menú que lle corresponde ao teu colexio e revísalo día a día antes de gardalo.
+- Sen conexión, o menú do comedor, a configuración e os avisos amosan o que está gardado no móbil e explican o que falta.
+- Podes unirte directamente cun código de convite. O resumo da tarde menciona o nome de cada criatura e abre a vista de mañá.
 
 Novidades de cada versión (en inglés): [CHANGELOG.md](CHANGELOG.md).
 

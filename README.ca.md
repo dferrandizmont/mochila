@@ -89,11 +89,11 @@ Les fotos i els PDF es llegeixen al telèfon i només se n’envia el text; si t
 
 ## Novetats
 
-**0.4.24**
+**0.4.25**
 
-- Importar el menú de l'escola és més fiable: s'ignoren les taules nutricionals, els codis d'al·lèrgens i les llegendes, i la proposta de sopar va al seu lloc.
-- Si un menú no es pot llegir, l'app ho explica i t'ofereix enviar-nos-el per correu.
-- Tornar a importar un menú al mateix editor ja no bloqueja el desament.
+- Menús de càtering més clars: tries tu quin menú és el de la teva escola i revises dia a dia abans de desar.
+- Sense connexió, el menú, la configuració i els avisos mostren el que hi ha desat al mòbil i expliquen què falta.
+- Unir-se amb un codi d'invitació és directe, i el resum de la tarda anomena cada fill o filla i obre el dia de demà.
 
 Novetats de cada versió (en anglès): [CHANGELOG.md](CHANGELOG.md).
 

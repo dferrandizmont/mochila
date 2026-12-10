@@ -89,11 +89,11 @@ Las fotos y los PDF se leen en el teléfono y solo se envía el texto; si eliges
 
 ## Novedades
 
-**0.4.24**
+**0.4.25**
 
-- Importar el menú del cole es más fiable: se ignoran tablas nutricionales, códigos de alérgenos y leyendas, y la propuesta de cena va a su sitio.
-- Si un menú no se puede leer, la app lo explica y te ofrece enviárnoslo por correo.
-- Volver a importar un menú en el mismo editor ya no bloquea el guardado.
+- Menús de catering más claros: eliges tú qué menú es el de tu escuela y revisas día a día antes de guardar.
+- Sin conexión, el menú, la configuración y los avisos muestran lo guardado en el móvil y explican qué falta.
+- Unirse con un código de invitación es directo, y el resumen de la tarde nombra a cada hijo e hija y abre el día de mañana.
 
 Novedades de cada versión (en inglés): [CHANGELOG.md](CHANGELOG.md).
 

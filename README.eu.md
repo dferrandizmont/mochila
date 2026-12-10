@@ -89,11 +89,11 @@ Argazkiak eta PDFak telefonoan irakurtzen dira, eta testua bakarrik bidaltzen da
 
 ## Berriak
 
-**0.4.24**
+**0.4.25**
 
-- Jantokiko menua inportatzea fidagarriagoa da orain. Aplikazioak nutrizio-taulak, alergenoen kodeak eta legendak baztertzen ditu, eta afarirako proposamena dagokion lekuan jartzen du.
-- Aplikazioak ezin badu menu bat irakurri, zer gertatu den azaltzen dizu eta menua guri posta elektronikoz bidaltzeko aukera ematen dizu.
-- Orain, menu bat editore berean berriro inportatu ondoren ere gorde dezakezu.
+- Cateringeko menuak argiago aurkezten dira orain. Zeuk aukeratzen duzu zure ikastetxeari dagokion menua, eta egunez egun berrikusten duzu gorde aurretik.
+- Konexiorik gabe, mugikorrean gordetakoa ikusten da menuan, konfigurazioan eta abisuetan, eta zer falta den azaltzen da.
+- Gonbidapen-kode batekin zuzenean batu zaitezke. Arratsaldeko laburpenak haur bakoitzaren izena aipatzen du, eta biharko ikuspegia irekitzen du.
 
 Bertsio bakoitzeko berrikuntzak (ingelesez): [CHANGELOG.md](CHANGELOG.md).
 
