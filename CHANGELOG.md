@@ -15,6 +15,15 @@ Settings.
 
 Nothing yet.
 
+## v0.4.26 (0.4.26+88) · 2026-12-11
+
+- «I have a code» is in Settings › Account for full adults while the family has no full plan, and the first time, while the trial is on, the app asks once after the school step whether you have one: a code gives the whole family the full plan for life. A code typed in the invitation field (or an invitation typed in the code sheet) takes you to the right place instead of failing, and the app now explains in reads how many a month you get, shows how many you have used (updated after every reading), and says when a code is no longer usable. An invitation link pasted in either field is recognised, the question waits for the server's own answer instead of a saved copy, and a guest who links an account from the code sheet comes back to it.
+- Codes now live on the server with a maximum of families each; the free plan without the pilot reads 25 messages a month.
+- Retrying a plan code for a marked family confirms the existing mark. Removing a mark for abuse blocks every code for that family and blocks its adults for 30 days.
+- With the pilot off, marked families give limited adults full reminders. Guests see a registration hint only when registration raises the import limits they reached.
+- The owner dashboard can create, copy, track, and invalidate full-plan codes, with each change recorded in the audit log. Creating and invalidating codes requires re-entering the dashboard password. The code list has pagination and exact search, creation results can be reloaded safely, and written codes without a family limit display a warning.
+- Small fixes: offline, the «Review the setup» row in Family shows its progress across the full width of the row, and «Add a day» in the menu explains that it needs a connection, as the import icon does. For people with limited access, the «Delete account» row now says it removes only their own account and access.
+
 ## v0.4.25 (0.4.25+87) · 2026-12-10
 
 - «I’ve been invited» opens the invitation entry from either Welcome and resumes after restarting the app. Welcome and Family explain when the current account already has a family. Adults with limited access see only the applicable notification and privacy options, and account deletion explains that it removes their own account and access.

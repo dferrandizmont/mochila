@@ -89,11 +89,12 @@ Les fotos i els PDF es llegeixen al telèfon i només se n’envia el text; si t
 
 ## Novetats
 
-**0.4.25**
+**0.4.26**
 
-- Menús de càtering més clars: tries tu quin menú és el de la teva escola i revises dia a dia abans de desar.
-- Sense connexió, el menú, la configuració i els avisos mostren el que hi ha desat al mòbil i expliquen què falta.
-- Unir-se amb un codi d'invitació és directe, i el resum de la tarda anomena cada fill o filla i obre el dia de demà.
+- Tens un codi? Des d'Ajustos › Compte el pots activar i tota la família tindrà el pla complet per sempre.
+- En començar, l'app explica quants missatges pots llegir gratis cada mes.
+- Si escrius un codi d'invitació al lloc equivocat, l'app et porta al lloc correcte.
+- Petites correccions sense connexió i per a les persones amb accés limitat.
 
 Novetats de cada versió (en anglès): [CHANGELOG.md](CHANGELOG.md).
 

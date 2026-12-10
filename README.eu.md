@@ -89,11 +89,12 @@ Argazkiak eta PDFak telefonoan irakurtzen dira, eta testua bakarrik bidaltzen da
 
 ## Berriak
 
-**0.4.25**
+**0.4.26**
 
-- Cateringeko menuak argiago aurkezten dira orain. Zeuk aukeratzen duzu zure ikastetxeari dagokion menua, eta egunez egun berrikusten duzu gorde aurretik.
-- Konexiorik gabe, mugikorrean gordetakoa ikusten da menuan, konfigurazioan eta abisuetan, eta zer falta den azaltzen da.
-- Gonbidapen-kode batekin zuzenean batu zaitezke. Arratsaldeko laburpenak haur bakoitzaren izena aipatzen du, eta biharko ikuspegia irekitzen du.
+- Kode bat duzu? Aktibatu Ezarpenak › Kontua atalean, eta familia osoak plan osoa izango du betiko.
+- Hasten zarenean, aplikazioak hilero doan irakur ditzakezun mezu kopurua azaltzen dizu.
+- Gonbidapen-kodea okerreko lekuan idazten baduzu, aplikazioak dagokion lekura eramango zaitu.
+- Hobekuntza txikiak konexiorik gabe erabiltzeko eta sarbide mugatua dutenentzat.
 
 Bertsio bakoitzeko berrikuntzak (ingelesez): [CHANGELOG.md](CHANGELOG.md).
 

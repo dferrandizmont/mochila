@@ -89,11 +89,12 @@ As fotos e os PDF lense no teléfono e só se envía o texto; se escolles unha l
 
 ## Novidades
 
-**0.4.25**
+**0.4.26**
 
-- Os menús do catering son máis claros. Ti escolles o menú que lle corresponde ao teu colexio e revísalo día a día antes de gardalo.
-- Sen conexión, o menú do comedor, a configuración e os avisos amosan o que está gardado no móbil e explican o que falta.
-- Podes unirte directamente cun código de convite. O resumo da tarde menciona o nome de cada criatura e abre a vista de mañá.
+- Tes un código? Actívao en Axustes › Conta e toda a familia terá o plan completo para sempre.
+- Ao comezar, a app explica cantas mensaxes podes ler gratis cada mes.
+- Se escribes un código de convite no lugar equivocado, a app lévate ao lugar correcto.
+- Pequenas melloras para usar sen conexión e para as persoas con acceso limitado.
 
 Novidades de cada versión (en inglés): [CHANGELOG.md](CHANGELOG.md).
 

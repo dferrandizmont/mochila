@@ -89,11 +89,12 @@ Photos and PDFs are read on your phone and only the text is sent; if you choose 
 
 ## What's new
 
-**0.4.25**
+**0.4.26**
 
-- Clearer caterer menus: you pick which menu is your school's and review day by day before saving.
-- Offline, the menu, setup and notices show what is saved on the phone and explain what is missing.
-- Joining with an invitation code is direct, and the evening summary names each child and opens tomorrow.
+- Have a code? Turn it on in Settings › Account and the whole family gets the full plan for life.
+- When you start, the app explains how many messages you can read for free each month.
+- If you type an invitation code in the wrong place, the app takes you to the right one.
+- Small fixes when offline and for people with limited access.
 
 What's new in each version (in English): [CHANGELOG.md](CHANGELOG.md).
 

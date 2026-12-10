@@ -89,11 +89,12 @@ Las fotos y los PDF se leen en el teléfono y solo se envía el texto; si eliges
 
 ## Novedades
 
-**0.4.25**
+**0.4.26**
 
-- Menús de catering más claros: eliges tú qué menú es el de tu escuela y revisas día a día antes de guardar.
-- Sin conexión, el menú, la configuración y los avisos muestran lo guardado en el móvil y explican qué falta.
-- Unirse con un código de invitación es directo, y el resumen de la tarde nombra a cada hijo e hija y abre el día de mañana.
+- ¿Tienes un código? Desde Ajustes › Cuenta puedes activarlo y toda la familia tendrá el plan completo para siempre.
+- Al empezar, la app explica cuántos mensajes puedes leer gratis cada mes.
+- Si escribes un código de invitación en el lugar equivocado, la app te lleva al sitio correcto.
+- Pequeños arreglos sin conexión y para las personas con acceso limitado.
 
 Novedades de cada versión (en inglés): [CHANGELOG.md](CHANGELOG.md).
 
