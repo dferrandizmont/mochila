@@ -89,12 +89,11 @@ Les fotos i els PDF es llegeixen al telèfon i només se n’envia el text; si t
 
 ## Novetats
 
-**0.4.26**
+**0.4.27**
 
-- Tens un codi? Des d'Ajustos › Compte el pots activar i tota la família tindrà el pla complet per sempre.
-- En començar, l'app explica quants missatges pots llegir gratis cada mes.
-- Si escrius un codi d'invitació al lloc equivocat, l'app et porta al lloc correcte.
-- Petites correccions sense connexió i per a les persones amb accés limitat.
+- Els codis de pla ara expliquen si un codi ja s'ha usat o ja no és vàlid, i quan en pots provar un altre.
+- La pregunta «Tens un codi?» apareix un cop per compte, no un cop per mòbil.
+- Les dates en basc ja no mostren un «(a)» solt.
 
 Novetats de cada versió (en anglès): [CHANGELOG.md](CHANGELOG.md).
 

@@ -89,12 +89,11 @@ Las fotos y los PDF se leen en el teléfono y solo se envía el texto; si eliges
 
 ## Novedades
 
-**0.4.26**
+**0.4.27**
 
-- ¿Tienes un código? Desde Ajustes › Cuenta puedes activarlo y toda la familia tendrá el plan completo para siempre.
-- Al empezar, la app explica cuántos mensajes puedes leer gratis cada mes.
-- Si escribes un código de invitación en el lugar equivocado, la app te lleva al sitio correcto.
-- Pequeños arreglos sin conexión y para las personas con acceso limitado.
+- Los códigos de plan ahora explican si un código ya se usó o ya no es válido, y cuándo puedes probar otro.
+- La pregunta «¿Tienes un código?» aparece una vez por cuenta, no una vez por móvil.
+- Las fechas en euskera ya no muestran un «(a)» suelto.
 
 Novedades de cada versión (en inglés): [CHANGELOG.md](CHANGELOG.md).
 

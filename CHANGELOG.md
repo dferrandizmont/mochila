@@ -15,6 +15,14 @@ Settings.
 
 Nothing yet.
 
+## v0.4.27 (0.4.27+89) · 2026-12-11
+
+- Plan codes: a code that has been used up and a code the owner invalidated now get different messages («Este código ya ha sido usado», «Este código ya no es válido»), and someone who activated a code in the last seven days is told the date they can use another one (in the family time zone) instead of the generic «too many attempts» text.
+- The «¿Tienes un código?» question appears once per account instead of once per phone, so a second account on the same device also sees it.
+- Named plan codes such as AFA-ESCOLA-TEST keep their own hyphens when typed in the invitation field, and editing a code there keeps the cursor in place.
+- Basque: dates no longer show a literal «(a)» or «(e)»; they read «abenduaren 18a, ostirala», «2026ko abenduaren 18a» and «2026ko abendua» (11 and 31 without the «a»).
+- The owner dashboard has a new, calmer look in light and dark, and a code that has reached its family limit shows «Usado» or «Agotado» instead of «Activo»; the code list is a compact table that fits a phone screen.
+
 ## v0.4.26 (0.4.26+88) · 2026-12-11
 
 - «I have a code» is in Settings › Account for full adults while the family has no full plan, and the first time, while the trial is on, the app asks once after the school step whether you have one: a code gives the whole family the full plan for life. A code typed in the invitation field (or an invitation typed in the code sheet) takes you to the right place instead of failing, and the app now explains in reads how many a month you get, shows how many you have used (updated after every reading), and says when a code is no longer usable. An invitation link pasted in either field is recognised, the question waits for the server's own answer instead of a saved copy, and a guest who links an account from the code sheet comes back to it.

@@ -89,12 +89,11 @@ Photos and PDFs are read on your phone and only the text is sent; if you choose 
 
 ## What's new
 
-**0.4.26**
+**0.4.27**
 
-- Have a code? Turn it on in Settings › Account and the whole family gets the full plan for life.
-- When you start, the app explains how many messages you can read for free each month.
-- If you type an invitation code in the wrong place, the app takes you to the right one.
-- Small fixes when offline and for people with limited access.
+- Plan codes now tell you whether a code was already used or is no longer valid, and when you can try another one.
+- The «Have a code?» question appears once per account, not once per phone.
+- Basque dates no longer show a stray «(a)».
 
 What's new in each version (in English): [CHANGELOG.md](CHANGELOG.md).
 

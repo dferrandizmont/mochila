@@ -89,12 +89,11 @@ As fotos e os PDF lense no teléfono e só se envía o texto; se escolles unha l
 
 ## Novidades
 
-**0.4.26**
+**0.4.27**
 
-- Tes un código? Actívao en Axustes › Conta e toda a familia terá o plan completo para sempre.
-- Ao comezar, a app explica cantas mensaxes podes ler gratis cada mes.
-- Se escribes un código de convite no lugar equivocado, a app lévate ao lugar correcto.
-- Pequenas melloras para usar sen conexión e para as persoas con acceso limitado.
+- Os códigos de plan agora explican se un código xa se usou ou xa non é válido, e cando podes probar outro.
+- A pregunta «Tes un código?» aparece unha vez por conta, non unha vez por móbil.
+- As datas en éuscaro xa non amosan un «(a)» solto.
 
 Novidades de cada versión (en inglés): [CHANGELOG.md](CHANGELOG.md).
 

@@ -89,12 +89,11 @@ Argazkiak eta PDFak telefonoan irakurtzen dira, eta testua bakarrik bidaltzen da
 
 ## Berriak
 
-**0.4.26**
+**0.4.27**
 
-- Kode bat duzu? Aktibatu Ezarpenak › Kontua atalean, eta familia osoak plan osoa izango du betiko.
-- Hasten zarenean, aplikazioak hilero doan irakur ditzakezun mezu kopurua azaltzen dizu.
-- Gonbidapen-kodea okerreko lekuan idazten baduzu, aplikazioak dagokion lekura eramango zaitu.
-- Hobekuntza txikiak konexiorik gabe erabiltzeko eta sarbide mugatua dutenentzat.
+- Plan-kodeek orain esaten dute kodea lehendik erabilia dagoen edo balio ez duen, eta noiz proba dezakezun beste bat.
+- «Kode bat duzu?» galdera kontu bakoitzeko behin agertzen da, ez telefono bakoitzeko.
+- Euskarazko datek ez dute jada «(a)» solteak erakusten.
 
 Bertsio bakoitzeko berrikuntzak (ingelesez): [CHANGELOG.md](CHANGELOG.md).
 
