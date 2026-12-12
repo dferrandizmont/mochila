@@ -89,11 +89,12 @@ Les fotos i els PDF es llegeixen al telèfon i només se n’envia el text; si t
 
 ## Novetats
 
-**0.4.27**
+**0.4.28**
 
-- Els codis de pla ara expliquen si un codi ja s'ha usat o ja no és vàlid, i quan en pots provar un altre.
-- La pregunta «Tens un codi?» apareix un cop per compte, no un cop per mòbil.
-- Les dates en basc ja no mostren un «(a)» solt.
+- Si t’han convidat, l’app et demana el codi abans d’iniciar la sessió i t’uneix a la família sense passar per la configuració.
+- Cada adult pot posar el seu nom a Ajustos › Compte, i ningú no surt ja com a «Sense nom».
+- Les mitges jornades i els dies curts no mostren hores després de la sortida.
+- Avisos més clars quan el servei està ocupat, i desar el menú és més segur.
 
 Novetats de cada versió (en anglès): [CHANGELOG.md](CHANGELOG.md).
 

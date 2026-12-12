@@ -89,11 +89,12 @@ As fotos e os PDF lense no teléfono e só se envía o texto; se escolles unha l
 
 ## Novidades
 
-**0.4.27**
+**0.4.28**
 
-- Os códigos de plan agora explican se un código xa se usou ou xa non é válido, e cando podes probar outro.
-- A pregunta «Tes un código?» aparece unha vez por conta, non unha vez por móbil.
-- As datas en éuscaro xa non amosan un «(a)» solto.
+- Se te convidaron, a app pídeche o código antes de iniciar sesión e únete á familia sen pasar pola configuración.
+- Cada adulto pode poñer o seu nome en Axustes › Conta, e xa ninguén aparece como «Sen nome».
+- As medias xornadas e os días curtos non amosan horas despois da saída.
+- Avisos máis claros cando o servizo está ocupado, e gardar o menú é máis seguro.
 
 Novidades de cada versión (en inglés): [CHANGELOG.md](CHANGELOG.md).
 

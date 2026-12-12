@@ -89,11 +89,12 @@ Las fotos y los PDF se leen en el teléfono y solo se envía el texto; si eliges
 
 ## Novedades
 
-**0.4.27**
+**0.4.28**
 
-- Los códigos de plan ahora explican si un código ya se usó o ya no es válido, y cuándo puedes probar otro.
-- La pregunta «¿Tienes un código?» aparece una vez por cuenta, no una vez por móvil.
-- Las fechas en euskera ya no muestran un «(a)» suelto.
+- Si te han invitado, la app te pide el código antes de iniciar sesión y te une a la familia sin pasar por la configuración.
+- Cada adulto puede poner su nombre en Ajustes › Cuenta, y nadie aparece ya como «Sin nombre».
+- Los medios días y los días cortos no muestran horas después de la salida.
+- Avisos más claros cuando el servicio está ocupado, y guardar el menú es más seguro.
 
 Novedades de cada versión (en inglés): [CHANGELOG.md](CHANGELOG.md).
 

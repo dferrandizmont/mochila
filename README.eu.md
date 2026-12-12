@@ -89,11 +89,12 @@ Argazkiak eta PDFak telefonoan irakurtzen dira, eta testua bakarrik bidaltzen da
 
 ## Berriak
 
-**0.4.27**
+**0.4.28**
 
-- Plan-kodeek orain esaten dute kodea lehendik erabilia dagoen edo balio ez duen, eta noiz proba dezakezun beste bat.
-- «Kode bat duzu?» galdera kontu bakoitzeko behin agertzen da, ez telefono bakoitzeko.
-- Euskarazko datek ez dute jada «(a)» solteak erakusten.
+- Gonbidatu bazaituzte, aplikazioak kodea eskatzen dizu saioa hasi aurretik, eta familiarekin bat egiten zaitu konfigurazioa egin gabe.
+- Heldu bakoitzak bere izena jar dezake Ezarpenak › Kontua atalean, eta inor ez da agertzen «Izenik gabe».
+- Egun erdiek eta egun laburrek ez dute irteeraren ondorengo ordurik erakusten.
+- Mezu argiagoak zerbitzua lanpetuta dagoenean, eta menua gordetzea seguruagoa da.
 
 Bertsio bakoitzeko berrikuntzak (ingelesez): [CHANGELOG.md](CHANGELOG.md).
 

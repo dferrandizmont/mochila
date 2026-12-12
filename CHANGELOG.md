@@ -15,6 +15,15 @@ Settings.
 
 Nothing yet.
 
+## v0.4.28 (0.4.28+90) · 2026-12-12
+
+- «I've been invited» now asks for the invitation code first, before signing in: type or paste it (a whole invite link works too), then sign in with Google or Apple and the app joins the family by itself (only for a code you confirmed; a code from an invite link just fills the screen in and waits for your tap), without going through the new-family setup. If the code does not work (expired, used, wrong), the code screen comes back with the code filled in and the reason; cancelling the sign-in keeps the code, going back forgets it, and an invite link opened while signed out lands on the same screen.
+- Every adult can set their own name: Settings > Account > Your name (also for adults with limited access), the «Add your name» button on your own row in Family (names are cleaned: no emoji, hidden or direction-changing characters, extra spaces, at most 80 characters), and one question after joining a family («What should the family call you?», prefilled from your sign-in name, with «Not now»). The name Sign in with Apple provides is sent when the account has none, so a new adult no longer shows up as «Unnamed».
+- Half days and short school days no longer show timetable rows past the exit time (a short day without its own timetable says hours may change, and Week shows its chip too); the big widget shrunk to 2x2 shows the same next thing as the small widget; and when two children's menus share the first course, the short menu line shows the dish that differs.
+- The fallback proxy allows more uploads and readings from devices sharing a connection. School setup and imports explain when to retry if the service is busy, unavailable or paused.
+- Signing in with Google no longer spins for ever when you leave the app while the account picker is open and come back: the button returns after a few seconds.
+- Lunch menu saves require a verified version for every month and diet. If a reload fails, the draft stays available for another attempt.
+
 ## v0.4.27 (0.4.27+89) · 2026-12-11
 
 - Plan codes: a code that has been used up and a code the owner invalidated now get different messages («Este código ya ha sido usado», «Este código ya no es válido»), and someone who activated a code in the last seven days is told the date they can use another one (in the family time zone) instead of the generic «too many attempts» text.

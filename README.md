@@ -89,11 +89,12 @@ Photos and PDFs are read on your phone and only the text is sent; if you choose 
 
 ## What's new
 
-**0.4.27**
+**0.4.28**
 
-- Plan codes now tell you whether a code was already used or is no longer valid, and when you can try another one.
-- The «Have a code?» question appears once per account, not once per phone.
-- Basque dates no longer show a stray «(a)».
+- If you were invited, the app asks for the code before you sign in and joins you to the family without the setup steps.
+- Every adult can set their name in Settings › Account, so nobody shows up as «Unnamed» any more.
+- Half days and short days no longer show hours after the exit time.
+- Clearer messages when the service is busy, and saving the menu is safer.
 
 What's new in each version (in English): [CHANGELOG.md](CHANGELOG.md).
 
