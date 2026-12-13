@@ -89,12 +89,11 @@ Photos and PDFs are read on your phone and only the text is sent; if you choose 
 
 ## What's new
 
-**0.4.28**
+**0.4.29**
 
-- If you were invited, the app asks for the code before you sign in and joins you to the family without the setup steps.
-- Every adult can set their name in Settings › Account, so nobody shows up as «Unnamed» any more.
-- Half days and short days no longer show hours after the exit time.
-- Clearer messages when the service is busy, and saving the menu is safer.
+- If you were invited, the link and the «Open in the app» button on the website open the app with the code already filled in, also right after installing.
+- After signing out, the sign-in screen also offers «I’ve been invited».
+- If you have not finished setup yet, you can now go back from «You’ve been invited» to the code field.
 
 What's new in each version (in English): [CHANGELOG.md](CHANGELOG.md).
 

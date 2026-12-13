@@ -89,12 +89,11 @@ Les fotos i els PDF es llegeixen al telèfon i només se n’envia el text; si t
 
 ## Novetats
 
-**0.4.28**
+**0.4.29**
 
-- Si t’han convidat, l’app et demana el codi abans d’iniciar la sessió i t’uneix a la família sense passar per la configuració.
-- Cada adult pot posar el seu nom a Ajustos › Compte, i ningú no surt ja com a «Sense nom».
-- Les mitges jornades i els dies curts no mostren hores després de la sortida.
-- Avisos més clars quan el servei està ocupat, i desar el menú és més segur.
+- Si t’han convidat, l’enllaç i el botó «Obre a l’app» del web obren l’app amb el codi ja escrit, també acabada d’instal·lar.
+- Després de tancar la sessió, la pantalla d’inici de sessió també ofereix «M’han convidat».
+- Si encara no has acabat la configuració, ara pots tornar des de «T’han convidat» al camp del codi.
 
 Novetats de cada versió (en anglès): [CHANGELOG.md](CHANGELOG.md).
 

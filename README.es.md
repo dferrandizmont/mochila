@@ -89,12 +89,11 @@ Las fotos y los PDF se leen en el teléfono y solo se envía el texto; si eliges
 
 ## Novedades
 
-**0.4.28**
+**0.4.29**
 
-- Si te han invitado, la app te pide el código antes de iniciar sesión y te une a la familia sin pasar por la configuración.
-- Cada adulto puede poner su nombre en Ajustes › Cuenta, y nadie aparece ya como «Sin nombre».
-- Los medios días y los días cortos no muestran horas después de la salida.
-- Avisos más claros cuando el servicio está ocupado, y guardar el menú es más seguro.
+- Si te han invitado, el enlace y el botón «Abrir en la app» de la web abren la app con el código ya escrito, también recién instalada.
+- Tras cerrar sesión, la pantalla de inicio de sesión también ofrece «Me han invitado».
+- Si aún no has terminado la configuración, ahora puedes volver desde «Te han invitado» al campo del código.
 
 Novedades de cada versión (en inglés): [CHANGELOG.md](CHANGELOG.md).
 

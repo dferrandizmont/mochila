@@ -15,6 +15,14 @@ Settings.
 
 Nothing yet.
 
+## v0.4.29 (0.4.29+91) · 2026-12-13
+
+- An invite link that opens the app from scratch keeps its code, so the invitation screen opens with it filled in even when the phone was still starting, had just made a guest session or was cleaning up after a sign-out.
+- "Open in the app" on the invitation page now opens La Mochila with the code filled in, on iPhone and on Android.
+- An invite link opened while the app was closed (or tapped again with the code screen open) now fills the code in on iPhone too; before, the code screen could come up empty.
+- After signing out, the sign-in screen now also offers "I've been invited", so you can enter a family code without going back to the welcome screen.
+- A guest who taps «I've been invited» › «Link an account» before finishing setup can now go back: the «You've been invited» screen has a Cancel button that returns to the code field, and it no longer talks about a code you typed when none was sent yet.
+
 ## v0.4.28 (0.4.28+90) · 2026-12-12
 
 - «I've been invited» now asks for the invitation code first, before signing in: type or paste it (a whole invite link works too), then sign in with Google or Apple and the app joins the family by itself (only for a code you confirmed; a code from an invite link just fills the screen in and waits for your tap), without going through the new-family setup. If the code does not work (expired, used, wrong), the code screen comes back with the code filled in and the reason; cancelling the sign-in keeps the code, going back forgets it, and an invite link opened while signed out lands on the same screen.

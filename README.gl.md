@@ -89,12 +89,11 @@ As fotos e os PDF lense no teléfono e só se envía o texto; se escolles unha l
 
 ## Novidades
 
-**0.4.28**
+**0.4.29**
 
-- Se te convidaron, a app pídeche o código antes de iniciar sesión e únete á familia sen pasar pola configuración.
-- Cada adulto pode poñer o seu nome en Axustes › Conta, e xa ninguén aparece como «Sen nome».
-- As medias xornadas e os días curtos non amosan horas despois da saída.
-- Avisos máis claros cando o servizo está ocupado, e gardar o menú é máis seguro.
+- Se te convidaron, a ligazón e o botón «Abrir na app» da web abren a app co código xa escrito, tamén recén instalada.
+- Despois de pechar a sesión, a pantalla de inicio de sesión tamén ofrece «Convidáronme».
+- Se aínda non remataches a configuración, agora podes volver desde «Convidáronte» ao campo do código.
 
 Novidades de cada versión (en inglés): [CHANGELOG.md](CHANGELOG.md).
 

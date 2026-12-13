@@ -89,12 +89,11 @@ Argazkiak eta PDFak telefonoan irakurtzen dira, eta testua bakarrik bidaltzen da
 
 ## Berriak
 
-**0.4.28**
+**0.4.29**
 
-- Gonbidatu bazaituzte, aplikazioak kodea eskatzen dizu saioa hasi aurretik, eta familiarekin bat egiten zaitu konfigurazioa egin gabe.
-- Heldu bakoitzak bere izena jar dezake Ezarpenak › Kontua atalean, eta inor ez da agertzen «Izenik gabe».
-- Egun erdiek eta egun laburrek ez dute irteeraren ondorengo ordurik erakusten.
-- Mezu argiagoak zerbitzua lanpetuta dagoenean, eta menua gordetzea seguruagoa da.
+- Gonbidatu bazaituzte, estekak eta webguneko «Ireki aplikazioan» botoiak aplikazioa kodea idatzita duela irekitzen dute, baita instalatu berritan ere.
+- Saioa itxi ondoren, saioa hasteko pantailak ere «Gonbidatu egin naute» eskaintzen du.
+- Konfigurazioa amaitu ez baduzu, orain «Gonbidatu zaituzte» pantailatik kodearen eremura itzul zaitezke.
 
 Bertsio bakoitzeko berrikuntzak (ingelesez): [CHANGELOG.md](CHANGELOG.md).
 
