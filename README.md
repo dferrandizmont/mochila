@@ -89,11 +89,11 @@ Photos and PDFs are read on your phone and only the text is sent; if you choose 
 
 ## What's new
 
-**0.4.29**
+**0.4.30**
 
-- If you were invited, the link and the «Open in the app» button on the website open the app with the code already filled in, also right after installing.
-- After signing out, the sign-in screen also offers «I’ve been invited».
-- If you have not finished setup yet, you can now go back from «You’ve been invited» to the code field.
+- Settings › Account is now organised into sections, with today’s and this month’s usage together.
+- After-school activities no longer show on public holidays or school breaks, nor in the bag for those days.
+- On summer camp days, the Illustrated widget says how many more things there are if they don’t all fit.
 
 What's new in each version (in English): [CHANGELOG.md](CHANGELOG.md).
 

@@ -89,11 +89,11 @@ Les fotos i els PDF es llegeixen al telèfon i només se n’envia el text; si t
 
 ## Novetats
 
-**0.4.29**
+**0.4.30**
 
-- Si t’han convidat, l’enllaç i el botó «Obre a l’app» del web obren l’app amb el codi ja escrit, també acabada d’instal·lar.
-- Després de tancar la sessió, la pantalla d’inici de sessió també ofereix «M’han convidat».
-- Si encara no has acabat la configuració, ara pots tornar des de «T’han convidat» al camp del codi.
+- Ajustos › Compte ara està ordenat per seccions, amb l’ús del dia i del mes junts.
+- Les extraescolars ja no surten en festius ni en vacances del curs, tampoc a la motxilla d’aquells dies.
+- Els dies de casal, el widget Il·lustrat diu quantes coses més hi ha si no hi caben totes.
 
 Novetats de cada versió (en anglès): [CHANGELOG.md](CHANGELOG.md).
 

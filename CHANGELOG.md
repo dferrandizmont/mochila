@@ -8,12 +8,27 @@ Numbering: the last number goes up with fixes and small tweaks (0.1.0 → 0.1.1)
 channels; Google Play and the App Store get several at once, so they can skip numbers.
 
 Mochila is still in its test stage, in Spain only: Android builds go to an open test on Google Play, and the App Store
-has an earlier build (0.4.15) for iPhone. The name in each heading is the release, and the number in brackets is the build the app shows in
+has it for iPhone. The name in each heading is the release, and the number in brackets is the build the app shows in
 Settings.
 
 ## Unreleased
 
 Nothing yet.
+
+## v0.4.30 (0.4.30+92) · 2026-12-22
+
+- Leaving a family no longer shows a connection error while the phone is online.
+- Settings › Account is now a page of titled sections (Profile, Usage, What your account includes, Your data, Session) instead of loose text. Today's and this month's analyses sit together in one card with a small progress bar, the limits are said once instead of three times, and the note about what is copied to another device opens only when you ask for it.
+- Family shows your new name as soon as you save it there or right after joining, without leaving the tab first.
+- An invite link opened while you are typing a code no longer replaces what you wrote; it still fills the field when it is empty.
+- An invitation code that came from a link is forgotten when you sign out, so the next account on the same phone never sees it.
+- If you have an invitation code as a guest and then choose to open an account you already had, the code is still filled in when you get there.
+- On Android, "Open in the app" on the invitation page can only open La Mochila, and takes you to its Google Play page when the app is not installed.
+- After-school activities no longer show on days off during the school year (public holidays, the Christmas break, free days), nor in the bag of those days. A summer camp, or an activity you entered with its own dates of up to three weeks, still shows.
+- The "Illustrated" widget now says how many more things there are ("There are 3 more things.") when a summer camp leaves no room for the rest.
+- Saving an activity or a summer camp with something missing or wrong now always says why next to the button; an end time before the start one used to do nothing.
+- After changing the app language, the names of the holidays on Today change with it, without restarting the app.
+- Settings › Account no longer tells a family with the full plan for life what it would have without a code.
 
 ## v0.4.29 (0.4.29+91) · 2026-12-13
 

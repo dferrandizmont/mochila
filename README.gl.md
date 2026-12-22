@@ -89,11 +89,11 @@ As fotos e os PDF lense no teléfono e só se envía o texto; se escolles unha l
 
 ## Novidades
 
-**0.4.29**
+**0.4.30**
 
-- Se te convidaron, a ligazón e o botón «Abrir na app» da web abren a app co código xa escrito, tamén recén instalada.
-- Despois de pechar a sesión, a pantalla de inicio de sesión tamén ofrece «Convidáronme».
-- Se aínda non remataches a configuración, agora podes volver desde «Convidáronte» ao campo do código.
+- Axustes › Conta, agora ordenada por seccións.
+- As extraescolares xa non saen en festivos nin nas vacacións do curso.
+- Os días de campamento, o widget Ilustrado di cantas cousas máis hai se non caben todas.
 
 Novidades de cada versión (en inglés): [CHANGELOG.md](CHANGELOG.md).
 

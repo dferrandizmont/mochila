@@ -89,11 +89,11 @@ Argazkiak eta PDFak telefonoan irakurtzen dira, eta testua bakarrik bidaltzen da
 
 ## Berriak
 
-**0.4.29**
+**0.4.30**
 
-- Gonbidatu bazaituzte, estekak eta webguneko «Ireki aplikazioan» botoiak aplikazioa kodea idatzita duela irekitzen dute, baita instalatu berritan ere.
-- Saioa itxi ondoren, saioa hasteko pantailak ere «Gonbidatu egin naute» eskaintzen du.
-- Konfigurazioa amaitu ez baduzu, orain «Gonbidatu zaituzte» pantailatik kodearen eremura itzul zaitezke.
+- Ezarpenak › Kontua orain ataletan antolatuta dago.
+- Eskolaz kanpoko jarduerak ez dira agertzen jaiegunetan eta ikasturteko oporretan.
+- Hiri-udalekuen egunetan, «Irudiduna» widgetak beste zenbat gauza dauden esaten du, denak sartzen ez badira.
 
 Bertsio bakoitzeko berrikuntzak (ingelesez): [CHANGELOG.md](CHANGELOG.md).
 

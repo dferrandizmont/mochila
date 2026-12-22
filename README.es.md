@@ -89,11 +89,11 @@ Las fotos y los PDF se leen en el teléfono y solo se envía el texto; si eliges
 
 ## Novedades
 
-**0.4.29**
+**0.4.30**
 
-- Si te han invitado, el enlace y el botón «Abrir en la app» de la web abren la app con el código ya escrito, también recién instalada.
-- Tras cerrar sesión, la pantalla de inicio de sesión también ofrece «Me han invitado».
-- Si aún no has terminado la configuración, ahora puedes volver desde «Te han invitado» al campo del código.
+- Ajustes › Cuenta está ahora ordenada por secciones, con el uso del día y del mes juntos.
+- Las extraescolares ya no salen en festivos ni en vacaciones del curso, tampoco en la mochila de esos días.
+- Los días de casal, el widget Ilustrado dice cuántas cosas más hay si no caben todas.
 
 Novedades de cada versión (en inglés): [CHANGELOG.md](CHANGELOG.md).
 
