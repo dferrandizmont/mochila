@@ -15,6 +15,17 @@ Settings.
 
 Nothing yet.
 
+## v0.4.31 (0.4.31+93) · 2026-12-23
+
+- Week and Month show a summer camp, or an activity you entered for those very dates, on days off too: in the day you pick, its mark and its bag. Before, the day said there was nothing planned.
+- An account that already has a family and opens the app with a pending invitation is told so at once, with a way back to Today, instead of being offered to set up a new family.
+- With an account signed in, an invite link no longer clears the code you are typing; and opening the same link again fills the field once you have emptied it.
+- A used invitation code now says it may have been used already and to ask for a new one.
+- Leaving a family says it is working while it does so.
+- What is missing in an activity or a summer camp is written above Save instead of covering the button.
+- In the date picker, today's number can be read when it is the chosen day.
+- An invite link that opens the app no longer shows an empty page behind the code.
+
 ## v0.4.30 (0.4.30+92) · 2026-12-22
 
 - Leaving a family no longer shows a connection error while the phone is online.

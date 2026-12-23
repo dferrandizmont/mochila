@@ -89,11 +89,11 @@ Argazkiak eta PDFak telefonoan irakurtzen dira, eta testua bakarrik bidaltzen da
 
 ## Berriak
 
-**0.4.30**
+**0.4.31**
 
-- Ezarpenak › Kontua orain ataletan antolatuta dago.
-- Eskolaz kanpoko jarduerak ez dira agertzen jaiegunetan eta ikasturteko oporretan.
-- Hiri-udalekuen egunetan, «Irudiduna» widgetak beste zenbat gauza dauden esaten du, denak sartzen ez badira.
+- Astea eta Hilabetea atalek hiri-udalekuak eta data propioko jarduerak eskolarik gabeko egunetan ere erakusten dituzte.
+- Familiatik irtetean ez da konexio-errore faltsurik agertzen, eta aplikazioa lanean ari dela ikusten duzu.
+- Gonbidapen-esteka batek ez du ezabatzen idazten ari zaren kodea.
 
 Bertsio bakoitzeko berrikuntzak (ingelesez): [CHANGELOG.md](CHANGELOG.md).
 

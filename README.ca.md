@@ -89,11 +89,11 @@ Les fotos i els PDF es llegeixen al telèfon i només se n’envia el text; si t
 
 ## Novetats
 
-**0.4.30**
+**0.4.31**
 
-- Ajustos › Compte ara està ordenat per seccions, amb l’ús del dia i del mes junts.
-- Les extraescolars ja no surten en festius ni en vacances del curs, tampoc a la motxilla d’aquells dies.
-- Els dies de casal, el widget Il·lustrat diu quantes coses més hi ha si no hi caben totes.
+- Setmana i Mes mostren els casals i les activitats amb dates pròpies també els dies sense escola.
+- En sortir d’una família ja no surt un fals «sense connexió», i veus que l’app està treballant.
+- Un enllaç d’invitació ja no esborra el codi que escrius.
 
 Novetats de cada versió (en anglès): [CHANGELOG.md](CHANGELOG.md).
 

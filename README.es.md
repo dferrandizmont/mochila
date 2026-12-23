@@ -89,11 +89,11 @@ Las fotos y los PDF se leen en el teléfono y solo se envía el texto; si eliges
 
 ## Novedades
 
-**0.4.30**
+**0.4.31**
 
-- Ajustes › Cuenta está ahora ordenada por secciones, con el uso del día y del mes juntos.
-- Las extraescolares ya no salen en festivos ni en vacaciones del curso, tampoco en la mochila de esos días.
-- Los días de casal, el widget Ilustrado dice cuántas cosas más hay si no caben todas.
+- Semana y Mes muestran los casales y las actividades con fechas propias también en días sin cole.
+- Al salir de una familia ya no aparece un falso «sin conexión», y ves que la app está trabajando.
+- Un enlace de invitación ya no borra el código que estás escribiendo.
 
 Novedades de cada versión (en inglés): [CHANGELOG.md](CHANGELOG.md).
 

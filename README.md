@@ -89,11 +89,11 @@ Photos and PDFs are read on your phone and only the text is sent; if you choose 
 
 ## What's new
 
-**0.4.30**
+**0.4.31**
 
-- Settings › Account is now organised into sections, with today’s and this month’s usage together.
-- After-school activities no longer show on public holidays or school breaks, nor in the bag for those days.
-- On summer camp days, the Illustrated widget says how many more things there are if they don’t all fit.
+- Week and Month now show summer camps and activities with their own dates on days off too.
+- Leaving a family no longer shows a false connection error, and the app tells you it is working.
+- An invite link no longer clears the code you are typing.
 
 What's new in each version (in English): [CHANGELOG.md](CHANGELOG.md).
 
