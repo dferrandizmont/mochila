@@ -12,7 +12,10 @@ After cloning, run once in this folder:
 git config user.name "Daniel Mont Ferrandiz"
 git config user.email dev@mainshai.com
 git config core.hooksPath .githooks
+git config identity.personalEmail <private address>
 ```
+
+The last setting stays in the clone and is never written in a file of this repository, whole or in parts. The hooks use it to search files and messages; without it, they refuse to run.
 
 - `.githooks/pre-commit` and `.githooks/commit-msg` refuse a commit with another identity or with the personal address in a staged file or the message.
 - `.githooks/pre-push` checks every commit about to be pushed, including any made with `--no-verify`.
