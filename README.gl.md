@@ -89,11 +89,12 @@ As fotos e os PDF lense no teléfono e só se envía o texto; se escolles unha l
 
 ## Novidades
 
-**0.4.31**
+**0.4.33**
 
-- Semana e Mes mostran os campamentos e as actividades con datas propias tamén nos días sen clase.
-- Ao saír dunha familia xa non aparece un falso «sen conexión», e ves que a app está a traballar.
-- Unha ligazón de convite xa non borra o código que escribes.
+- Inicia sesión con Google ou Apple desde a primeira pantalla e usa un código do colexio ou de convite.
+- As excursións de varios días aparecen cada día en Semana e Mes.
+- Agóchanse máis nomes das capturas de chat no móbil antes de lelas.
+- Despois de ler un menú, a app pídeche que o compares co papel.
 
 Novidades de cada versión (en inglés): [CHANGELOG.md](CHANGELOG.md).
 

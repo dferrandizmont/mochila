@@ -89,11 +89,12 @@ Photos and PDFs are read on your phone and only the text is sent; if you choose 
 
 ## What's new
 
-**0.4.31**
+**0.4.33**
 
-- Week and Month now show summer camps and activities with their own dates on days off too.
-- Leaving a family no longer shows a false connection error, and the app tells you it is working.
-- An invite link no longer clears the code you are typing.
+- Sign in with Google or Apple from the first screen, and use a school or invitation code.
+- Trips lasting several days appear on every day in Week and Month.
+- More names in chat screenshots are hidden on your phone before reading.
+- After reading a menu, the app asks you to compare it with the paper.
 
 What's new in each version (in English): [CHANGELOG.md](CHANGELOG.md).
 

@@ -89,11 +89,12 @@ Argazkiak eta PDFak telefonoan irakurtzen dira, eta testua bakarrik bidaltzen da
 
 ## Berriak
 
-**0.4.31**
+**0.4.33**
 
-- Astea eta Hilabetea atalek hiri-udalekuak eta data propioko jarduerak eskolarik gabeko egunetan ere erakusten dituzte.
-- Familiatik irtetean ez da konexio-errore faltsurik agertzen, eta aplikazioa lanean ari dela ikusten duzu.
-- Gonbidapen-esteka batek ez du ezabatzen idazten ari zaren kodea.
+- Hasi saioa Googlerekin edo Applerekin lehen pantailatik, eta erabili ikastetxeko kodea edo gonbidapen-kodea.
+- Hainbat eguneko irteerak egun guztietan agertzen dira Astea eta Hilabetea ataletan.
+- Txataren pantaila-argazkietako izen gehiago ezkutatzen dira mugikorrean, irakurri aurretik.
+- Menu bat irakurri ondoren, aplikazioak paperarekin alderatzeko eskatzen dizu.
 
 Bertsio bakoitzeko berrikuntzak (ingelesez): [CHANGELOG.md](CHANGELOG.md).
 

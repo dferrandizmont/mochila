@@ -89,11 +89,12 @@ Las fotos y los PDF se leen en el teléfono y solo se envía el texto; si eliges
 
 ## Novedades
 
-**0.4.31**
+**0.4.33**
 
-- Semana y Mes muestran los casales y las actividades con fechas propias también en días sin cole.
-- Al salir de una familia ya no aparece un falso «sin conexión», y ves que la app está trabajando.
-- Un enlace de invitación ya no borra el código que estás escribiendo.
+- Entra con Google o Apple desde la primera pantalla y usa un código del cole o de invitación.
+- Las excursiones de varios días aparecen cada día en Semana y Mes.
+- Se ocultan más nombres de las capturas de chat en el móvil antes de leerlas.
+- Después de leer un menú, la app te pide compararlo con el papel.
 
 Novedades de cada versión (en inglés): [CHANGELOG.md](CHANGELOG.md).
 

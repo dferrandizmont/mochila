@@ -15,6 +15,141 @@ Settings.
 
 Nothing yet.
 
+## v0.4.33 (0.4.33+95) · 2026-12-28
+
+- If saving a weekly instruction or school closure is interrupted, Mochila picks up where it left off and keeps existing entries.
+- If a cancellation fails or is interrupted, its card comes back for review when the event may still be there.
+- Retrying a save after a lost connection keeps one agenda entry and saves any corrections made before the retry.
+- The inbox keeps separate notices for different children, even when they have the same title or wording.
+- Payments and permission slips with one date use it as their deadline, and older entries with just a start date now get deadline reminders.
+- You can correct the weekdays of a weekly instruction before saving it.
+- Pickup time corrections show the new hour when the message gives it.
+- Separate payments and events stay separate even when they cost the same or start at the same time.
+- Changes to past events are flagged for review, and wording about the next occurrence points to the future.
+- A payment or permission slip that is explicitly due today keeps today's deadline when the message names the weekday too.
+- Separate charges with the same price per session keep their own totals.
+- Notices for all families in a specific class are checked against your children's classes.
+- A snack container no longer adds lunch to the bag, and lunch instructions stay with the trip and children they apply to.
+- A one-off change to what to bring no longer suggests a weekly reminder.
+- Guests are asked to try again in a minute or two when readings already in progress are the only reason for a pause.
+- When a message reading comes back unreadable, Mochila makes one more attempt and uses a stronger reader when available.
+- Older Android widget taps no longer undo newer packing changes.
+- A deleted event can disappear from the phone calendar even when the agenda is empty.
+- Quickly undoing an archive reopens the item while the change saves.
+- School closures keep every date when the clocks change.
+- Packing reminders fit alongside other reminders without crowding out earlier ones.
+- Alternating pickup plans keep the right weeks when you edit them.
+- Family refreshes while you’re viewing it and when you return to it.
+- Switching date ranges in a chat import uses less memory.
+- Longer contact names with class labels are hidden before chat screenshots are processed, and a line that could be a name is hidden too, while the title of an event stays.
+- The members WhatsApp lists under the name of a group are hidden before a chat screenshot is read.
+- The sender of a chat screenshot is hidden also under a day label (“Today”) or an unread mark, and in a group whose name has no class.
+- On an iPhone, a message you are pasting is not offered to you again.
+- A clipboard copy Mochila has already seen stays hidden from automatic offers.
+- Holiday names and school summaries update when you change the app language.
+- Changes and cancellations that give only a day number now check upcoming dates first. Place names such as Montserrat no longer trigger a weekday warning.
+- Rescheduled trips and hour corrections now follow the date of the original event. When you paste a stamped WhatsApp message, Mochila counts from the day it was sent.
+- In the setup, swiping no longer skips the children step and loses the name you had typed.
+- The first screen and the invitation now say what is shared: what you confirm. Proposals still waiting stay on the phone that read the message.
+- The setup shows the evening summary as on only when notifications are allowed, with a button to turn them on.
+- Going back to a setup you left half way keeps the same number of steps.
+- While you type the school, the option to write it by hand stays in view above the keyboard.
+- After leaving a family, the message says what stays there and that coming back needs a new invitation.
+- A new user whose phone cannot be verified can go back to the first choice.
+- After reading a menu or a timetable, the app no longer says that everything matches: it asks you to compare it with the paper.
+- After importing another month of the menu, you stay on that month.
+- Giving a start time to a trip of several days asks for the end time too, instead of dropping the last day.
+- “Undo” is easy to read in every colour, and works for as long as you can see it.
+- Sending the photo of a menu no longer waits for ever with a weak signal.
+- On an iPhone that cannot be verified, the button says that Apple works too.
+- The notes about a menu that has just been read show only on its month.
+- Turning the evening summary on during the setup keeps the time you had chosen.
+- The invitation page names the invitation button as the app does, and the school code question says that one person at home is enough to activate it.
+- Today no longer hides something to take because a sibling has the same thing in their bag, or something that comes back home.
+- The card and “Why?” now say which day a date like “tomorrow” was counted from.
+- A trip or event that lasts several days shows all its dates before you add it.
+- A trip or event that lasts several days shows on every one of its days in the week and the month, not only on the first.
+- After adding one thing from a message, you can open it in the agenda.
+- A cancellation shows the time of the saved event, without details that no longer apply.
+- A change of pick-up time now has a clear name on the card.
+- Things already done stay in the week, ticked, and can be reopened.
+- Later payments and signatures in the week say “Pay” or “Sign”.
+- Two cancellations confirmed one after the other share one Undo that brings both back, and no other message or question takes its place.
+- Adding a change to a saved item keeps what somebody else did to it meanwhile; if both changed the same thing, the card shows it again so you decide.
+- Correcting one thing on a card, such as the price, no longer marks a doubtful date or child as checked, and the card compares with what you wrote.
+- A change to the school day on a card is named in words.
+- “Confirm all” says how many were really saved, also when some could not be, and then still asks about what there was to bring.
+- When both adults wrote notes on the same item, both are kept.
+- A change that would also clear an end date or a school trip, or bring back a child taken off a trip, is shown on the card first.
+- A card whose saved item was deleted says so and offers to add it as new.
+- A card that was being saved when the app closed comes back if it cannot be checked, for example with no connection.
+- Changing the time of a payment or permission slip marks its date as checked.
+- A card names in words a change of whether something is taken to school or comes home.
+- On Android, a chat screenshot is read from top to bottom, so the title and the message arrive in the right order.
+- In screenshots of class groups, the tags that say whose family each person is are left out, along with the names of who writes.
+- When you add several chat screenshots at once, the names are hidden in all of them, not only in the first.
+- A date keeps its month when the person who writes has a similar name (Marc and “març”, Abril and “abril”), in copied messages and in screenshots.
+- WhatsApp’s own notices in a chat screenshot, such as who joined, left or pinned a message, no longer carry a name.
+
+## v0.4.32 (0.4.32+94) · 2026-12-24
+
+- The first screen offers "Sign in with Google or Apple" (Google on Android) to everyone, whether or not you already have an account, and says that "Let’s start" works without one. A new account is asked whether to start a family or join the one it was invited to: until you choose, no family is created. The sign-in is still there if you close the app before starting.
+- On the first step of the setup, a new account shows its e-mail (or Google or Apple, if it has none), "I’ve been invited" while the family is empty, and a way to choose another account.
+- Someone without an account can type a plan code first: the app then asks to sign in, keeps the code and activates it by itself. The sign-in screen always has a way back to where you were, and the setup goes on from the same step.
+- Closing the app in the middle of the setup comes back to the same step, with the school you had picked, instead of skipping the ones that were left.
+- Signing in with an account whose family has no children yet opens the setup, instead of an empty Today.
+- Signing in from a phone used without an account, with an account that exists but has no family, now works: you choose between starting one and joining somebody else's. When nothing had been saved on the phone, the app says so and no longer asks to export or erase it.
+- "Settings" is written next to its gear in Family.
+- The code sheet has a button to close it, and closing it without a code activated returns to the question instead of losing it. While the code is being checked it waits for the answer, so the question no longer comes back for a code that had been activated.
+- "I have an invitation code" in Family also recognises a plan code when you already have a family, and lets you use it right there.
+- Week says when something has to be paid or signed, with its deadline, instead of naming the trip as if it were that day; its day cards, the evening summary and the view of a person with limited access say "Pay" or "Sign" too.
+- A deadline of "Monday 11 at the latest" is no longer written as "before Monday 11".
+- A copied message that was already read and saved is not read again when the app offers it: it tells you so and lets you choose.
+- In the setup, the button no longer covers the next field while the keyboard is open, and "Next" goes from the name to the class.
+- "Tomorrow" in a copied WhatsApp message is counted from the day it was written, not from the day you paste it, when the copy says when each message was sent. For that, the day and time of those messages are sent too; phone numbers still never are, and the names the app recognises are replaced first. With the phone set to another time zone, the times are those of the family, in chat imports too. A very long copy keeps its latest messages.
+- When a message moves a trip to another day, the app asks whether to move also what there was to bring that day, with the list. What was saved with the trip comes ticked and the rest is up to you. Nothing moves without your yes, payments and authorisations stay where they are, and what could not be moved is named.
+- The invitation tells the other adult to tap "I’ve been invited" on the first screen, and an account that already has a family is told the easiest way to join another one.
+- A photo or PDF of a menu headed only with the name of the month ("GENER") is offered to be read from its image, as the ones titled "Menú de gener" already were, also when it is shared from the gallery: reading the text alone could put dishes on the wrong day. The choice is still yours each time.
+- On the iPhone, a photo of a menu, a timetable or a school calendar taken at an angle, sideways or upside down is straightened before it is read, as on Android: the dishes no longer end up on other days, nor a menu in the wrong month.
+- A photo or PDF shared into the app that the app takes for a menu, a timetable or a school calendar is read from its text only when it may be a chat or name somebody (a message time, a phone, a child’s diet): the app no longer offers to send its image. From the school screens the choice is still there.
+- In a photo of a menu, "Iogurt" and other desserts are no longer joined to the dish above, which left the second course empty on those days.
+- The review of a menu no longer lists public holidays among the working days it could not find.
+- A menu that was read almost whole asks you to check it against the paper, instead of saying that it could not be read; doubtful days are only mentioned when some are marked.
+- A code that has reached its maximum number of families says so and tells you what to do, instead of "already used". Right after activating a code, the setup says how many reads your family has, not what it would have without one.
+- Saving the school in the setup no longer shows an error when everything had been saved.
+- The same words everywhere: "reads" for what the plan counts, "trial" for the test period and, in Catalan, "escola".
+- The names of activities and summer camps keep the capitals you gave them inside a sentence ("Nadal QA", "Casal Bola Blava"), in Today, the widget and the notifications. A plain "Swimming" still reads as an ordinary word.
+- The line on top of Week names the summer camp, or the activity you entered for those very dates, when there is nothing else coming up, instead of saying it is a quiet week.
+- The activities list shows the dates of an activity with its own dates, instead of "Custom".
+- While you are leaving a family, the app no longer asks you again whether to leave.
+- An invite link opened right after joining a family no longer closes the question about your name or the reminders.
+- The offer to read a copied message waits until you close the invitation screens.
+- Setting up a family right after signing in with a new account is steadier: the reminders wait until the family exists instead of asking too soon and making the app start over.
+- On Android, an invite link you already opened, or a text or file you already shared, no longer comes back when the system closes the app and you open it again.
+- On Android, a text you share with La Mochila is no longer lost when the system had closed the app in the background.
+- On Android, the widgets redraw by themselves a few seconds after you change the phone's font size, and the drawing of the "Illustrated" one is no longer cut at the bottom with large text.
+- The widget made small uses its free lines for the list of things to bring, instead of ending it in "…" with room below.
+- Reading a message: a trip or a party keeps the time it starts. "We leave at 9 and get back at 4:30 pm" could be saved at 4:30 pm; now the time of the return or the end is never taken as the start.
+- Reading a message: your child's class is recognised however it is written ("2n", "2º", "segundo", "P4", "I4", "from 1st to 3rd"). A message in Spanish for "2º" was set aside as being for another class when you had typed "2n".
+- Reading a message: messages are no longer set aside because of wording that only looks like a class, such as "from 5 to 7", "3 and 4 February" or "second-hand clothes".
+- Reading a message: a lunch is no longer added to the bag when the message says it is not needed or does not mention one, and a reminder that begins "we remind you again" no longer reads as something the school sends home.
+- Reading a message: an outing that leaves in the afternoon, or a meeting or match that ends at 1 pm, is no longer shown as a short school day, and "no class in the afternoon" is no longer a day without school.
+- Reading a message: return times written in words ("back at half past four", "las 5 menos cuarto") are read whole.
+- Reading a message: a room, an address or a class mentioned in passing ("in room 2B", "the 6th years are the judges") no longer makes the card ask who it is for. And a message for another class is only set aside when it is clear; if in doubt, it is shown and asks.
+- Reading a message: titles keep their acronyms and numbers ("PE kit", "Trip (2nd instalment)").
+- Reading a message about something you already have: things to bring are added to your list and never replace it. "Bring breakfast on Thursday" could offer to cut "breakfast, lunch, water" down to "breakfast". Only a message that says something is no longer needed can take it out, and "Confirm all" never includes that card. When it is not clear what is no longer needed, or for whom, the list stays and the card says so; when nothing is left to bring, the title says it too, so the reminder stops asking for it; and what does not fit in a full list is named in the notes. "On Thursday 14 there is no need to bring lunch" now takes the lunch out of what you had saved for that day; before, it could come as a new event, even as "Lunch at school". And what to bring on Friday no longer offers to move Thursday's bag: it is a new thing to bring, and an event only changes day in "Confirm all" when the message says that it moves. When a message says that something is no longer on the day you had it ("not Friday 15 but Thursday 21", "the trip on the 15th moves to the 21st"), the app finds it and offers to move it, instead of adding a second one.
+- Reading a menu: when the dessert was read on the same line as the main course ("Roast chicken yoghurt"), they are two dishes again.
+- The evening notification says what there is to pay or sign for the next day ("pay Trip to the museum", "sign Trip to the museum"). With the title alone, the last day to pay for a trip read as the day of the trip.
+- Next month's menu, photographed or shared before the month begins, is read and checked like any other, also when its heading does not say the year ("January", "Menu January, school year 2026-27"). It was shown as one that could not be read, or came back empty. The same goes for last month's.
+- Reading a timetable with A and B weeks: a start date without its year ("week A starts on 11 January") takes the nearest year, instead of always the current one.
+- Reading a menu: fruit on its own (an apple, a pear, a mandarin) is the dessert, not a side dish.
+- After "How do you want to start?", a new account no longer sees "We couldn’t reach the server" while its answer is on its way. "Try again" shows that it is loading too.
+- The code screen of a signed-in account has a button to go back.
+- A menu, timetable or school calendar read from a screenshot of a chat no longer sends the names of the people who write in it: they are replaced on your phone, as in any other message.
+- Spanish phone numbers written like "93 712 34 56", with two spaces or with the 34 in front, are now replaced on your phone before a text is read, as the other ways of writing them already were.
+- When a trip moves to another day, a thing to bring that was not saved with it is listed but no longer ticked, also when it is the only one.
+- Choosing another account with a plan code typed says the whole way to type it again, and only if you leave the current data.
+
 ## v0.4.31 (0.4.31+93) · 2026-12-23
 
 - Week and Month show a summer camp, or an activity you entered for those very dates, on days off too: in the day you pick, its mark and its bag. Before, the day said there was nothing planned.

@@ -89,11 +89,12 @@ Les fotos i els PDF es llegeixen al telèfon i només se n’envia el text; si t
 
 ## Novetats
 
-**0.4.31**
+**0.4.33**
 
-- Setmana i Mes mostren els casals i les activitats amb dates pròpies també els dies sense escola.
-- En sortir d’una família ja no surt un fals «sense connexió», i veus que l’app està treballant.
-- Un enllaç d’invitació ja no esborra el codi que escrius.
+- Entra amb Google o Apple des de la primera pantalla i fes servir un codi de l’escola o d’invitació.
+- Les excursions de diversos dies apareixen cada dia a Setmana i Mes.
+- S’amaguen més noms de les captures de xat al mòbil abans de llegir-les.
+- Després de llegir un menú, l’app et demana que el comparis amb el paper.
 
 Novetats de cada versió (en anglès): [CHANGELOG.md](CHANGELOG.md).
 
